@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carnet PoE2 1.0</title>
+<meta name="claude:search" content="Carnet de notes en français sur Path of Exile 2 version 1.0 : mécaniques, farming, crafting, méta et outils. On navigue par onglets et on cherche un mot dans toutes les pages. Présentation sombre ou claire, pensée pour le téléphone.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+/* une colonne de lecture, onglets collants, tableaux défilants */
+:root{--fond:#eef0f2;--carte:#fff;--encre:#1c2229;--doux:#55616d;--trait:#cdd3da;--or:#80560f;
+--off:#1d6b47;--guide:#2b5c8a;--doute:#9a4a14;--titre:'Alegreya SC',Georgia,serif;--texte:'Source Sans 3',system-ui,sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--fond:#141a21;--carte:#1c242d;--encre:#dde2e7;--doux:#98a5b1;--trait:#323d49;--or:#d3a557;--off:#6cc79a;--guide:#84b6e6;--doute:#e89a62;color-scheme:dark}}
+:root[data-theme="dark"]{--fond:#141a21;--carte:#1c242d;--encre:#dde2e7;--doux:#98a5b1;--trait:#323d49;--or:#d3a557;--off:#6cc79a;--guide:#84b6e6;--doute:#e89a62;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--encre);font:17px/1.55 var(--texte);overflow-wrap:break-word}
+header{position:sticky;top:0;z-index:2;background:var(--carte);border-bottom:2px solid var(--or);padding:8px 16px 0}
+.barre,main{max-width:760px;margin:0 auto}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;column-gap:6px;font-size:.95rem}
+nav a{padding:6px 0;color:var(--doux);text-decoration:none;font-weight:600;border-bottom:3px solid transparent}
+nav a[aria-current]{color:var(--or);border-color:var(--or)}
+input{width:100%;font:inherit;padding:8px 12px;border:1px solid var(--trait);border-radius:6px;background:var(--fond);color:var(--encre)}
+main{padding:16px 16px 48px}
+h1,h2{font-family:var(--titre);line-height:1.2;text-wrap:balance}
+h1{font-size:1.75rem;color:var(--or);margin:.3em 0 .5em}
+h2{font-size:1.3rem;margin:1.6em 0 .5em;padding-bottom:4px;border-bottom:1px solid var(--trait)}
+h3{font-size:1.08rem;margin:1.4em 0 .4em;color:var(--or)}
+h4{margin:1.2em 0 .3em}
+a{color:var(--guide)}
+a:focus-visible,input:focus-visible{outline:2px solid var(--or);outline-offset:2px}
+ul,ol{padding-left:1.3em} li{margin:.25em 0}
+.scroll{overflow-x:auto;border:1px solid var(--trait);border-radius:6px;background:var(--carte);margin:.8em 0}
+table{border-collapse:collapse;width:100%;font-size:.93rem;font-variant-numeric:tabular-nums}
+th,td{padding:7px 10px;text-align:left;vertical-align:top;border-bottom:1px solid var(--trait);min-width:6.5em}
+tr:last-child td{border-bottom:0}
+th{color:var(--or)}
+.tag{display:inline-block;font-size:.72rem;font-weight:700;line-height:1.5;padding:0 6px;border:1px solid;border-radius:4px;vertical-align:1px}
+.off{color:var(--off)} .guide{color:var(--guide)} .doubt{color:var(--doute)}
+.releve{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--trait);border:1px solid var(--trait);border-radius:6px;overflow:hidden}
+.releve div{background:var(--carte);padding:8px 12px} dt{color:var(--doux);font-size:.85rem} dd{margin:0;font-weight:700;font-size:1.15rem;font-variant-numeric:tabular-nums}
+.alerte{border-left:4px solid var(--doute);padding:4px 12px}
+.sommaire{list-style:none;padding:0}
+.sommaire a{display:block;padding:10px 0;border-bottom:1px solid var(--trait);text-decoration:none;color:var(--encre)}
+.sommaire b{display:block;font-family:var(--titre);font-size:1.15rem;color:var(--or)} .sommaire span{color:var(--doux)}
+.legende,footer{color:var(--doux);font-size:.9rem}
+.js .page{display:none} .js .page.on{display:block}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header><div class="barre">
+<input id="q" type="search" placeholder="Chercher : omen, shock, Expedition…" aria-label="Chercher dans toutes les pages">
+<nav><!--NAV--></nav>
+</div></header>
+<main>
+<p id="rien" hidden>Aucun résultat. Essaie un mot plus court ou le terme anglais du jeu.</p>
+<!--PAGES-->
+<footer><p>Notes personnelles rédigées à partir de guides tiers et des notes officielles, sans test en jeu. Site non affilié à Grinding Gear Games.</p></footer>
+</main>
+<script>
+(()=>{
+document.documentElement.classList.add('js');
+const q=document.getElementById('q'),pages=[...document.querySelectorAll('.page')],liens=[...document.querySelectorAll('nav a')];
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+function montrer(){
+  const mot=norm(q.value.trim()),ici=location.hash.slice(1),courant=pages.some(p=>p.id==='p-'+ici)?ici:'accueil';
+  let total=0;
+  for(const p of pages){
+    let n=0;
+    for(const b of p.querySelectorAll('.bloc')){const ok=!mot||norm(b.textContent).includes(mot);b.hidden=!ok;if(ok)n++}
+    total+=n;
+    p.classList.toggle('on',mot?n>0:p.id==='p-'+courant);
+  }
+  liens.forEach(a=>!mot&&a.hash==='#'+courant?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  document.getElementById('rien').hidden=!mot||total>0;
+}
+q.addEventListener('input',()=>{montrer();scrollTo(0,0)});
+addEventListener('hashchange',()=>{q.value='';montrer();scrollTo(0,0)});
+montrer();
+})();
+</script>
+</body>
+</html>

@@ -2,6 +2,33 @@
 
 Mis à jour le 23/12/2026 au soir. Version 1.0.0c, ligue Conquerors of Wraeclast. Guides et annonces de créateurs, rien n'a été testé en jeu : les gains sont les leurs et souvent optimistes.
 
+## Au niveau 90 et plus
+
+À ce niveau, farme d'abord la currency : l'XP vient en plus, et lentement.
+
+- L'XP est pleine dans une bande d'environ 3 + niveau/16 autour de toi, soit à peu près 8 niveaux à 90. Une T15 est en zone 79, une T16 en zone 80 : tu es déjà au-delà, l'XP est réduite.
+- Chaque mort en map coûte 10 % de la barre d'XP. Un Omen of Amelioration réduit cette perte de 75 % : garde-en un actif quand ta barre est haute.
+- Reste à 4 ou 5 mods tant que tu meurs. 6 mods, c'est une seule vie.
+
+| Si ton perso | Farm conseillé |
+|---|---|
+| meurt encore en T15 | redescends en T11-T14 : Grand Expedition « alch and go » ou essences, et améliore ton stuff |
+| tient en T15, budget limité | Grand Expedition « alch and go », ou Abyss avec des tablettes pas chères |
+| est solide en T15-T16 | Expedition avec Logbooks, Breach ou Ritual, puis les boss pinnacle |
+| vise le niveau 100 | T15-T16 à faible risque, tablettes avec XP gagnée, Breach et Delirium pour la densité (Ritual rapporte plus de loot) |
+
+## Selon ton niveau
+
+| Niveau | Où tu en es | Quoi faire | Objectif avant la suite |
+|---|---|---|---|
+| 1 à 64 | Campagne | Avance, ne farme pas longtemps. Essences et coffres sur le chemin, garde tes Divines | Finir l'acte 6 |
+| 65 à 74 | Waystones T1 à T10 | Atlas d'icône en icône, essences, Expedition sans tablette | 650 de vie ou plus, résistances positives |
+| 75 à 84 | T11 à T15 | Grand Expedition « alch and go » ou Abyss, Crisis Fragments, Arbiter of Ash | Résistances à 75 %, clear sans mort |
+| 85 à 89 | T15 | Une seule mécanique à fond, spécialise l'atlas | Finir les 75 points |
+| 90 et plus | T15-T16, pinnacles | Voir la section ci-dessus | Selon ton build |
+
+Les tranches sont des repères : ce qui décide vraiment, c'est ton équipement et ta survie, plus que ton niveau.
+
 ## Quoi farmer selon ton cas
 
 | Ton cas | Fais ça | Pourquoi |
@@ -167,4 +194,5 @@ Pas de trade ni de Currency Exchange. Choisis selon ce qu'il faut à ton build :
 - https://farmofexile.com/poe2/article/ritual-omen-farming-in-rite-of-the-nameless-city-chains
 - https://poexile.com/farming/
 - https://outputlag.com/guides/path-of-exile-2-1-0-patch-notes-changes/
+- https://ninthskygames.com/en/poe2/guides/poe2-how-to-reach-level-100
 - https://poe.ninja/poe2/economy/conquerorsofwraeclast/currency/divine-orb

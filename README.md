@@ -4,6 +4,6 @@ Site en français : mécaniques, farming, crafting, méta et outils de Path of E
 
 - Texte : `contenu/*.md` (et `contenu/accueil.html`)
 - Générer : `pip install markdown && python3 build.py` → `docs/index.html`
-- Publier : GitHub Pages, branche `main`, dossier `/docs`
+- Publier : pousser main, puis `git subtree split --prefix docs -b gh-pages && git push origin gh-pages`
 
 Site non affilié à Grinding Gear Games.

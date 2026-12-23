@@ -1,0 +1,974 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carnet PoE2 1.0</title>
+<meta name="claude:search" content="Carnet de notes en français sur Path of Exile 2 version 1.0 : mécaniques, farming, crafting, méta et outils. On navigue par onglets et on cherche un mot dans toutes les pages. Présentation sombre ou claire, pensée pour le téléphone.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+/* une colonne de lecture, onglets collants, tableaux défilants */
+:root{--fond:#eef0f2;--carte:#fff;--encre:#1c2229;--doux:#55616d;--trait:#cdd3da;--or:#80560f;
+--off:#1d6b47;--guide:#2b5c8a;--doute:#9a4a14;--titre:'Alegreya SC',Georgia,serif;--texte:'Source Sans 3',system-ui,sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--fond:#141a21;--carte:#1c242d;--encre:#dde2e7;--doux:#98a5b1;--trait:#323d49;--or:#d3a557;--off:#6cc79a;--guide:#84b6e6;--doute:#e89a62;color-scheme:dark}}
+:root[data-theme="dark"]{--fond:#141a21;--carte:#1c242d;--encre:#dde2e7;--doux:#98a5b1;--trait:#323d49;--or:#d3a557;--off:#6cc79a;--guide:#84b6e6;--doute:#e89a62;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--encre);font:17px/1.55 var(--texte);overflow-wrap:break-word}
+header{position:sticky;top:0;z-index:2;background:var(--carte);border-bottom:2px solid var(--or);padding:8px 16px 0}
+.barre,main{max-width:760px;margin:0 auto}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;column-gap:6px;font-size:.95rem}
+nav a{padding:6px 0;color:var(--doux);text-decoration:none;font-weight:600;border-bottom:3px solid transparent}
+nav a[aria-current]{color:var(--or);border-color:var(--or)}
+input{width:100%;font:inherit;padding:8px 12px;border:1px solid var(--trait);border-radius:6px;background:var(--fond);color:var(--encre)}
+main{padding:16px 16px 48px}
+h1,h2{font-family:var(--titre);line-height:1.2;text-wrap:balance}
+h1{font-size:1.75rem;color:var(--or);margin:.3em 0 .5em}
+h2{font-size:1.3rem;margin:1.6em 0 .5em;padding-bottom:4px;border-bottom:1px solid var(--trait)}
+h3{font-size:1.08rem;margin:1.4em 0 .4em;color:var(--or)}
+h4{margin:1.2em 0 .3em}
+a{color:var(--guide)}
+a:focus-visible,input:focus-visible{outline:2px solid var(--or);outline-offset:2px}
+ul,ol{padding-left:1.3em} li{margin:.25em 0}
+.scroll{overflow-x:auto;border:1px solid var(--trait);border-radius:6px;background:var(--carte);margin:.8em 0}
+table{border-collapse:collapse;width:100%;font-size:.93rem;font-variant-numeric:tabular-nums}
+th,td{padding:7px 10px;text-align:left;vertical-align:top;border-bottom:1px solid var(--trait);min-width:6.5em}
+tr:last-child td{border-bottom:0}
+th{color:var(--or)}
+.tag{display:inline-block;font-size:.72rem;font-weight:700;line-height:1.5;padding:0 6px;border:1px solid;border-radius:4px;vertical-align:1px}
+.off{color:var(--off)} .guide{color:var(--guide)} .doubt{color:var(--doute)}
+.releve{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--trait);border:1px solid var(--trait);border-radius:6px;overflow:hidden}
+.releve div{background:var(--carte);padding:8px 12px} dt{color:var(--doux);font-size:.85rem} dd{margin:0;font-weight:700;font-size:1.15rem;font-variant-numeric:tabular-nums}
+.alerte{border-left:4px solid var(--doute);padding:4px 12px}
+.sommaire{list-style:none;padding:0}
+.sommaire a{display:block;padding:10px 0;border-bottom:1px solid var(--trait);text-decoration:none;color:var(--encre)}
+.sommaire b{display:block;font-family:var(--titre);font-size:1.15rem;color:var(--or)} .sommaire span{color:var(--doux)}
+.legende,footer{color:var(--doux);font-size:.9rem}
+.js .page{display:none} .js .page.on{display:block}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header><div class="barre">
+<input id="q" type="search" placeholder="Chercher : omen, shock, Expedition…" aria-label="Chercher dans toutes les pages">
+<nav><a href="#accueil">Accueil</a><a href="#mecaniques">Mécaniques</a><a href="#farming">Farming</a><a href="#crafting">Crafting</a><a href="#meta">Méta</a><a href="#outils">Outils</a></nav>
+</div></header>
+<main>
+<p id="rien" hidden>Aucun résultat. Essaie un mot plus court ou le terme anglais du jeu.</p>
+<article id="p-accueil" class="page" data-titre="Accueil">
+<h1>Path of Exile 2, version 1.0</h1>
+<p>Ligue Conquerors of Wraeclast. Les notes de jeu réunies au même endroit : mécaniques, farming, crafting, méta et outils.</p>
+<dl class="releve">
+  <div><dt>Relevé du</dt><dd>23/12/2026</dd></div>
+  <div><dt>Version</dt><dd>1.0.0c, Hotfix 5</dd></div>
+  <div><dt>1 Divine</dt><dd>298 Exalted</dd></div>
+  <div><dt>1 Divine</dt><dd>25 Chaos</dd></div>
+</dl>
+<p class="alerte">Les prix bougent vite et le jeu vient de sortir. Vérifie le patch et <a href="https://poe.ninja/poe2/economy/conquerorsofwraeclast/currency">poe.ninja</a> avant un gros achat ou un craft cher.</p>
+<ul class="sommaire">
+  <li><a href="#mecaniques"><b>Mécaniques</b><span>Dégâts, altérations, défenses, classes, endgame</span></a></li>
+  <li><a href="#farming"><b>Farming</b><span>Progression, atlas, stratégies, économie, SSF</span></a></li>
+  <li><a href="#crafting"><b>Crafting</b><span>Orbes, essences, omens, méthodes par budget</span></a></li>
+  <li><a href="#meta"><b>Méta et prix</b><span>Ascendances et compétences les plus jouées</span></a></li>
+  <li><a href="#outils"><b>Outils</b><span>Calcul de build, filtre de loot, règles GGG</span></a></li>
+</ul>
+<p class="legende"><span class="tag off">officiel</span> notes GGG · <span class="tag guide">guide</span> guide tiers, à revérifier · <span class="tag doubt">incertain</span> non confirmé</p>
+</article>
+<article id="p-mecaniques" class="page" data-titre="Mécaniques"><h1>Mécaniques</h1><section class="bloc"><p>Relevé le 23/12/2026. Version 1.0 (sortie le 11/12/2026, PT), dernier correctif vu : 1.0.0c Hotfix 5.</p>
+<p>Fiabilité : <span class="tag off">officiel</span> notes officielles GGG (fait foi) · <span class="tag guide">guide</span> guide tiers, souvent antérieur à la 1.0, à revérifier · <span class="tag doubt">incertain</span> incertain ou sources contradictoires.</p>
+<p>Sources officielles : <a href="https://pathofexile2.com/community/post/683">notes 1.0</a> · <a href="https://pathofexile2.com/community/patch-notes">liste des correctifs</a></p>
+</section><section class="bloc"><h2>Combat</h2>
+<h3>Ordre de calcul des dégâts <span class="tag guide">guide</span></h3>
+<ol>
+<li>Dégâts plats additionnés.</li>
+<li>Conversion (compétence d'abord, puis autres sources, plafond 100 %) ; « gain as extra » ajoute sans convertir.</li>
+<li>« increased/reduced » : additionnés entre eux.</li>
+<li>« more/less » : chacun multiplie séparément.</li>
+<li>Critique : bonus de base +100 % (soit 200 % des dégâts).</li>
+<li>Côté cible : « taken as », puis armure / résistances, puis dégâts subis (plat, increased, more).
+Source : <a href="https://mobalytics.gg/poe-2/guides/damage-defence-calc-order">mobalytics.gg/poe-2/guides/damage-defence-calc-order</a></li>
+</ol>
+<h3>Altérations</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Altération</th>
+<th>Effet / base</th>
+<th>Durée</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bleed</td>
+<td>30 % du phys (avant mitigation) par s <span class="tag off">officiel</span> ; plus fort si la cible bouge ou « Aggravated » <span class="tag guide">guide</span> ; ignore l'ES <span class="tag guide">guide</span></td>
+<td>8 s sur monstres <span class="tag off">officiel</span>, 5 s sur joueurs <span class="tag guide">guide</span></td>
+</tr>
+<tr>
+<td>Poison</td>
+<td>20 % du phys (+chaos selon la source) par s <span class="tag guide">guide</span><span class="tag doubt">incertain</span> ; ignore l'ES <span class="tag guide">guide</span> ; 1 cumul par défaut <span class="tag guide">guide</span></td>
+<td>4 s <span class="tag off">officiel</span></td>
+</tr>
+<tr>
+<td>Ignite</td>
+<td>20 % des dégâts feu par s <span class="tag guide">guide</span><span class="tag doubt">incertain</span></td>
+<td>5 s <span class="tag off">officiel</span></td>
+</tr>
+<tr>
+<td>Chill</td>
+<td>ralentit</td>
+<td>8 s monstres, 2 s joueurs <span class="tag guide">guide</span></td>
+</tr>
+<tr>
+<td>Freeze</td>
+<td>jauge à remplir avec du froid</td>
+<td>4 s <span class="tag guide">guide</span><span class="tag doubt">incertain</span></td>
+</tr>
+<tr>
+<td>Shock</td>
+<td>+20 % dégâts subis ; 1 % de chance par 4 % du seuil d'altération infligé <span class="tag guide">guide</span></td>
+<td>8 s / 4 s joueurs <span class="tag guide">guide</span></td>
+</tr>
+<tr>
+<td>Electrocute</td>
+<td>jauge foudre, interrompt</td>
+<td>5 s <span class="tag guide">guide</span><span class="tag doubt">incertain</span></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Seuil d'altération joueur : moitié de la vie max <span class="tag guide">guide</span>.</li>
+<li>Exposure : -30 % rés élémentaires <span class="tag off">officiel</span>.</li>
+<li>Withered : +5 % dégâts sur la durée subis, 10 cumuls <span class="tag off">officiel</span>.</li>
+<li>Critical Weakness : +1 % crit total par cumul, max 10, 8 s <span class="tag off">officiel</span>.</li>
+<li>Armour Break / Fully Broken : 15 s, +25 % dégâts phys subis <span class="tag off">officiel</span>.</li>
+<li>Impale : max 20 cumuls <span class="tag off">officiel</span>.</li>
+<li>Freeze/Pin « consommables » : 1 fois (normal, magique), 2 (rare), 3 (unique) <span class="tag off">officiel</span>.</li>
+<li>Opening Blow : cible au-dessus de 65 % (normal), 80 % (magique), 90 % (rare), 95 % (unique) <span class="tag off">officiel</span>.</li>
+<li>Corrupted Blood : debuff qui ajoute de la perte de vie quand on subit des dégâts, max 50 % de la vie max ; la récupération excédentaire l'efface <span class="tag off">officiel</span>.</li>
+<li>Nouveaux : Decay (compétences chaos), Necrotic Poison (hors limite de cumuls) <span class="tag off">officiel</span>.</li>
+</ul>
+<h3>Étourdissement <span class="tag guide">guide, 2025</span></h3>
+<ul>
+<li>Seuil = vie max (+ plat, puis increased). Coups seulement.</li>
+<li>Light stun : interruption. Heavy stun : jauge sous la barre de vie, immobilise ; les joueurs n'y sont pas soumis.</li>
+<li>Physique et mêlée : +50 % chacun ; chiffres exacts à revérifier <span class="tag doubt">incertain</span> (autres guides : mêlée +25 %, non-physique -25 %).</li>
+</ul>
+<h3>Défenses</h3>
+<ul>
+<li>Armure : réduction = A / (A + 12 × coup), max 90 % <span class="tag guide">guide</span>. Bonne contre les petits coups, faible contre les gros.</li>
+<li>Évasion : chance = 1 − (préc × 1,25)/(préc + 0,3 × évasion), max 95 % ; évite coups d'attaque et projectiles/strikes, pas les DoT <span class="tag guide">guide, 2025</span>. Entropie = pas de longues séries de malchance.</li>
+<li>Deflection : déclenchée, réduit le coup d'au moins 40 % <span class="tag guide">guide</span>.</li>
+<li>Energy Shield : avant la vie, se recharge après un délai ; chaos en retire le double ; bleed et poison le traversent <span class="tag guide">guide</span>.</li>
+<li>Résistances : plafond 75 % (90 % max) <span class="tag guide">guide</span>. Pénalités de campagne : prévoir large en fin d'acte <span class="tag doubt">incertain</span> valeur 1.0 à vérifier.</li>
+<li>Block : annule le coup ; les effets « on hit » s'appliquent encore selon les sources <span class="tag doubt">incertain</span>.</li>
+<li>« reduced damage taken » s'additionne, « less » se multiplie.</li>
+<li>Ordre d'absorption : redirections, buffs, Guard, ES, mana avant vie, vie <span class="tag guide">guide</span>.</li>
+<li>Charms : jusqu'à 6 emplacements <span class="tag off">officiel</span> ; ceintures +1 à 2 <span class="tag off">officiel</span>.
+Sources : <a href="https://maxroll.gg/poe2/getting-started/defence-guide">maxroll.gg/poe2/getting-started/defence-guide</a> · <a href="https://mobalytics.gg/poe-2/guides/evasion">mobalytics.gg/poe-2/guides/evasion</a> · /ailments · /shock · /stun</li>
+</ul>
+</section><section class="bloc"><h2>Personnages</h2>
+<h3>10 classes, 26 ascendances <span class="tag guide">guide : games.gg ; Duelist et Shadow confirmés O</span></h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Classe</th>
+<th>Attr.</th>
+<th>Ascendances</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Warrior</td>
+<td>For</td>
+<td>Titan, Warbringer, Smith of Kitava</td>
+</tr>
+<tr>
+<td>Ranger</td>
+<td>Dex</td>
+<td>Deadeye, Pathfinder</td>
+</tr>
+<tr>
+<td>Huntress</td>
+<td>Dex</td>
+<td>Amazon, Ritualist, Spirit Walker</td>
+</tr>
+<tr>
+<td>Sorceress</td>
+<td>Int</td>
+<td>Stormweaver, Chronomancer, Disciple of Varashta</td>
+</tr>
+<tr>
+<td>Mercenary</td>
+<td>For/Dex</td>
+<td>Witchhunter, Gemling Legionnaire, Tactician</td>
+</tr>
+<tr>
+<td>Monk</td>
+<td>Dex/Int</td>
+<td>Invoker, Acolyte of Chayula, Martial Artist</td>
+</tr>
+<tr>
+<td>Druid</td>
+<td>For/Int</td>
+<td>Shaman, Oracle</td>
+</tr>
+<tr>
+<td>Witch</td>
+<td>Int</td>
+<td>Infernalist, Blood Mage, Lich (+ Abyssal Lich)</td>
+</tr>
+<tr>
+<td>Duelist (1.0)</td>
+<td>For/Dex</td>
+<td>Knight, Master at Arms</td>
+</tr>
+<tr>
+<td>Shadow (1.0)</td>
+<td>Dex/Int</td>
+<td>Assassin, Infiltrator</td>
+</tr>
+<tr>
+<td>Marauder et Templar pas sortis. Ascendance : Trial of the Sekhemas ou Trial of Chaos <span class="tag guide">guide</span>.</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Attributs : For +2 vie, Dex +5 précision, Int +2 mana par point <span class="tag guide">guide</span>.</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h3>Gemmes <span class="tag guide">guide</span></h3>
+<ul>
+<li>9 emplacements de compétences ; 2 supports par gemme, jusqu'à 5 avec Jeweller's Orbs (Lesser, Greater, Perfect).</li>
+<li>Gemmes taillées depuis les Uncut (Skill, Support, Spirit). Chaque support ajoute +5 à l'attribut de sa couleur.</li>
+<li>Spirit : réservé par buffs persistants, minions permanents, meta gems (déclenchement à énergie).</li>
+<li>Lineage supports : drop endgame/boss <span class="tag guide">guide</span> ; limite d'équipement à revérifier <span class="tag doubt">incertain</span>.</li>
+<li>1.0 : 82 nouveaux supports dont 12 Lineage <span class="tag doubt">incertain · résumé tiers</span>. Le Hooded One peut retransformer une gemme contre de l'or <span class="tag off">officiel</span>.</li>
+<li>Beaucoup de supports retirés (Poison I-III, Bleed I-IV, Volatility...) <span class="tag off">officiel</span>.</li>
+</ul>
+<h3>Arbre passif et changements 1.0 <span class="tag off">officiel</span></h3>
+<ul>
+<li>Refund gratuit. 63 emplacements de joyaux, derrière des notables. Rayon des joyaux -30 %.</li>
+<li>Quasi plus de % de chance de crit sur l'arbre ; plus de sources de bleed/poison/armour break/blind/daze/impale.</li>
+<li>Charges max : seules les notables +1 restent.</li>
+<li>Keystones ajoutés : Emergency Aid, Trarthan Ingenuity, Arcane Archery, Withering Disintegration, Indomitable Will, Embrace the Night. Pain Attunement et Unwavering Stance refaits.</li>
+<li>Flasks : récupération et charges très renforcées.</li>
+<li>Mods caster : niveaux de gemmes réduits (bâton +4/+5, baguette +3/+4, focus +1), dégâts « more » sur armes caster.</li>
+<li>Aftershocks de Molten Fissure : -70 %, 0,5 s mini. Dégâts de sorts des spectres/bêtes fortement réduits.</li>
+<li>Ancestral Boost : 2 ancêtres à 50 % less.</li>
+<li>Qualité d'objet plafonnée à 50 %.</li>
+</ul>
+<h3>Correctifs depuis la sortie <span class="tag off">officiel</span></h3>
+<ul>
+<li>1.0.0b : Festering Wounds 8 s ; Forge Hammer corrigé ; projectiles de retour (Blazing Vortex, Tornado Shot) sans dégâts.</li>
+<li>1.0.0c : or des troupes divisé par 2, maps Acte 5 réactivées, boss final Acte 6 et Lumerius retouchés, Vulnerability ennemie réduite.</li>
+<li>Hotfix 1.0.0 : Shroud temporairement bridé ; Lightning Slam (Gemling) 75 % less.</li>
+<li><span class="tag guide">guide</span><span class="tag doubt">incertain</span> Annoncés, non patchés au 20/12 : buff Cyclone, traps Shadow, coûts mana des arbalètes.</li>
+</ul>
+</section><section class="bloc"><h2>Endgame</h2>
+<h3>Waystones et maps <span class="tag guide">guide</span></h3>
+<ul>
+<li>Tiers 1 à 16 = zone 65 à 80 (T6 = 70, T11 = 75). Citadelles : T15+.</li>
+<li>Boss « powerful » : peut donner le tier supérieur ; rares : même tier. Doryani vend jusqu'à un tier sous ton max (cap T14).</li>
+<li>Essais limités : jusqu'à 6 portails ; plus la waystone a de mods, moins il y en a (6 mods = une seule vie).</li>
+<li>Mort en map : -10 % d'un niveau d'XP. Campagne : aucune perte.</li>
+<li>Tablettes (8 types) : bonus placés dans la map device, à partir de zone 65.</li>
+<li>Maps qui peuvent être perdues définitivement <span class="tag off">officiel</span> : Jade Isles, Sacred Reservoir, Derelict Mansion, Sealed Vault, Patriarch Halls, Matriarch Halls.</li>
+</ul>
+<h3>Atlas 1.0</h3>
+<ul>
+<li>Arbre central refait : 75 points, via maps à icône de la Forteresse et quêtes <span class="tag off">officiel</span>.</li>
+<li>Boss pinnacle de ligue : 3 points (avant 6), Expedition inchangé <span class="tag off">officiel</span>.</li>
+<li>Fin de forteresse : Arbiter of Ash puis Arbiter of Divinity <span class="tag guide">guide</span>.</li>
+<li>Les guides parlant de 335 points datent d'avant la 1.0.</li>
+</ul>
+<h3>Activités <span class="tag guide">guide</span></h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Activité</th>
+<th>Récompense</th>
+<th>Boss</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Breach</td>
+<td>catalysts, anneaux</td>
+<td>Xesht (300 splinters)</td>
+</tr>
+<tr>
+<td>Expedition</td>
+<td>logbooks, vendeurs Kalguur</td>
+<td>Olroth</td>
+</tr>
+<tr>
+<td>Delirium</td>
+<td>liquides/émotions, splinters</td>
+<td>Simulacrum, 15 vagues (300 splinters)</td>
+</tr>
+<tr>
+<td>Ritual</td>
+<td>omens contre tribute</td>
+<td>King in the Mist</td>
+</tr>
+<tr>
+<td>Trial of Sekhemas</td>
+<td>ascendance, reliques (Honour)</td>
+<td>Zarohk</td>
+</tr>
+<tr>
+<td>Trial of Chaos</td>
+<td>ascendance, soul cores</td>
+<td>Trialmaster</td>
+</tr>
+<tr>
+<td>Aussi : Abyss, Temple Vaal, essences, strongboxes.</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h3>Ligue Conquerors of Wraeclast</h3>
+<ul>
+<li><span class="tag off">officiel</span> Troupes à recruter, batailles ; 3 factions avec forteresse ; 100+ châteaux (rareté, maps spéciales) ; commandants qui farment des waystones en temps réel à ta place.</li>
+<li><span class="tag off">officiel</span> Trésors de château : matériaux de reforge qui posent des mods « fractured » aléatoires (Sanguar Resin/Thread/Oil en campagne).</li>
+<li><span class="tag off">officiel</span> Vétérans +50 % Army Power, élites +100 % ; puissance ennemie endgame mini 1800.</li>
+<li><span class="tag guide">guide</span> Jusqu'à 3 commandants ; +1 % rareté par château tenu par ta faction <span class="tag doubt">incertain</span>.</li>
+</ul>
+<p>Sources : <a href="https://allthings.how/path-of-exile-2-atlas-endgame-guide/">allthings.how/path-of-exile-2-atlas-endgame-guide/</a> · <a href="https://aelegionbuilds.com/learn/death-penalty/">aelegionbuilds.com/learn/death-penalty/</a> · <a href="https://mgn.gg/poe2/endgame-mapping-guide">mgn.gg/poe2/endgame-mapping-guide</a> · <a href="https://maxroll.gg/poe2/resources/pinnacle-bosses">maxroll.gg/poe2/resources/pinnacle-bosses</a></p></section></article><article id="p-farming" class="page" data-titre="Farming"><h1>Farming</h1><section class="bloc"><p>État au <strong>23/12/2026</strong> : version 1.0.0c (hotfix 5 du 18/12), ligue <strong>Conquerors of Wraeclast</strong>, lancée le 11/12 (PST). Jeu gratuit. Modes de ligue : SC, HC, SSF.</p>
+<p>Sources : guides tiers publiés en 1.0, pas de test en jeu. Les gains annoncés sont ceux de créateurs (souvent optimistes). <span class="tag doubt">incertain</span> = non confirmé. La page officielle des patch notes n'a pas pu être lue.</p>
+</section><section class="bloc"><h2>1. Ce qui change en 1.0 (ne pas réutiliser les réflexes d'accès anticipé)</h2>
+<ul>
+<li>Arbre d'atlas central : <strong>75 points</strong>, gagnés seulement sur les cartes à icône de la Precursor Fortress et par quêtes. Plus d'auto-complétion.</li>
+<li>Boss pinnacle de mécanique : 3 points au lieu de 6 (Expedition garde 6).</li>
+<li>Jade Isles, Sacred Reservoir, Derelict Mansion, Sealed Vault, Patriarch/Matriarch Halls : <strong>échec possible à la mort</strong>.</li>
+<li>Fragments de boss : ne montent plus avec le mod « Waystones trouvées » des tablettes (la chance de drop de la waystone compte toujours).</li>
+<li>Ritual : 4 omens « Chaotic » supprimés. Abyss : omens moins fréquents, Amanamu's Void non garanti.</li>
+<li>Delirium : les Simulacrum Splinters tombent pendant la rencontre.</li>
+<li>Fracturing Orb : exige 4 mods fracturables.</li>
+<li>Cartes de ville : 3 tablettes au lieu de 4, effets réduits de 25 % <span class="tag doubt">une seule source</span>.</li>
+</ul>
+</section><section class="bloc"><h2>2. Progression endgame (ordre conseillé)</h2>
+<ol>
+<li>Finir l'acte 6, quête <em>Legacy of the Precursors</em> : Doryani (Ziggurat Refuge) donne la 1re waystone.</li>
+<li>Tour Precursor → Ancient Gateway → Precursor Fortress (Burning Monolith).</li>
+<li>Western et Eastern Gateway + Enigma Chambers (T11+) → Crisis Fragments → <strong>Arbiter of Ash</strong> (3 pts par kill).</li>
+<li>Se gear en T11 (niveau 75) avant de viser T15. Corrupted Nexus (maître Doryani).</li>
+<li>T15+ : Patriarch Halls (Origin Spark) + Matriarch Halls (Origin Cradle) → Origin Core → <strong>Arbiter of Divinity</strong>.</li>
+<li>Finir les 75 points, puis spécialiser <strong>une seule mécanique</strong>.</li>
+</ol>
+<p>Waystones : T1-T16 = zones 65-80 (T15 = 79). Tier supérieur via <em>Powerful Map Boss</em>, ou 3 → 1 au Forgemaster's Bench. Doryani en vend (~1 tier sous le meilleur fini). Transmute + Augment T1-5, Alchemy dès T6, Exalted vers T14. 5 mods tant que le gear est faible (6 mods = 0 revive). Résistances : malus de -60 %.</p>
+<p>Survie avant profit (repère début de maps : 650+ vie, résistances ≥ 0, puis les plafonner).</p>
+</section><section class="bloc"><h2>3. Atlas</h2>
+<p>Ordre du premier remplissage :</p>
+<ul>
+<li>Fellow Outcasts, Serle's Legacy, les trois <em>Eons</em> (Domination, Escalation, Contamination).</li>
+<li>Après une Gateway : Mutating Monsters, Adaptive Biology, The Journey Ahead (option rareté ou pack size).</li>
+<li>Puis Environment of the Exceptional, History of the Precursors (slot tablette), Patriarch's / Matriarch's / Divine Power.</li>
+<li>Plus tard seulement : Nemesis Rising et l'option effectiveness (rares plus tanky).</li>
+</ul>
+<p>Maîtres : <strong>Hilda</strong> (4 Great Beasts, plus de rares, le plus rapide), <strong>Doryani</strong> (3 Corrupted Nexus + Immured Fury, +1 revive, bon choix par défaut), <strong>Jado</strong> (uniques, à faire en dernier). Un seul actif à la fois.</p>
+<p>Priorité de loot : rareté des monstres &gt; rareté de zone (waystone, tablettes) &gt; rareté du gear (rendements décroissants, sans effet sur les coffres). La vitesse de clear vaut plus qu'une rareté au-delà de ~150 %.</p>
+<p>Gains = annonces de créateurs, non vérifiées.</p>
+</section><section class="bloc"><h2>Tier list synthétique</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Farm</th>
+<th>Niveau</th>
+<th>Budget / build requis</th>
+<th>Gain annoncé</th>
+<th>SSF</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Grand Expedition « alch and go » (waystone T15 + Alch, coffres de currency seuls)</td>
+<td>S</td>
+<td>faible</td>
+<td>20+ div en 3-4 h</td>
+<td>oui</td>
+</tr>
+<tr>
+<td>Expedition avec Logbooks + 2-3 tablettes</td>
+<td>S</td>
+<td>build très solide</td>
+<td>~50 div la meilleure carte</td>
+<td>oui</td>
+</tr>
+<tr>
+<td>Abyss, faction Ulaman (éviter Kurgal)</td>
+<td>A</td>
+<td>clear rapide</td>
+<td>~1 div / 3 cartes (petit budget) ; ~15 div/h (gros)</td>
+<td>oui</td>
+</tr>
+<tr>
+<td>Breach rares (3 tablettes Breach)</td>
+<td>A</td>
+<td>build fort</td>
+<td>100+ div/jour</td>
+<td>oui</td>
+</tr>
+<tr>
+<td>Temple d'Atziri (smithies)</td>
+<td>A ou D selon source</td>
+<td>fort, long à monter</td>
+<td>30-40 div/h</td>
+<td>oui</td>
+</tr>
+<tr>
+<td>Ritual (omens, ex. Whittling ~3 div)</td>
+<td>A/B</td>
+<td>correct, toute carte</td>
+<td>~35 div/h</td>
+<td>oui</td>
+</tr>
+<tr>
+<td>Essences en montant l'atlas (T1→T15)</td>
+<td>B</td>
+<td>début de maps</td>
+<td>~26 div sur 30-40 cartes</td>
+<td>oui</td>
+</tr>
+<tr>
+<td>Zones Cleansed → Fracturing Orbs</td>
+<td>B</td>
+<td>T15</td>
+<td>~1,5 orb + 1 div / carte</td>
+<td>oui</td>
+</tr>
+<tr>
+<td>Trial of Chaos (Ultimatum 75-80)</td>
+<td>B/C</td>
+<td>build faible OK</td>
+<td>5-10 div un bon run 24 étages</td>
+<td>oui</td>
+</tr>
+<tr>
+<td>Boss rush fragments</td>
+<td>C</td>
+<td>gros dégâts T15</td>
+<td>~6 chaos de profit par run</td>
+<td>oui</td>
+</tr>
+<tr>
+<td>Delirium + Ritual/Abyss</td>
+<td>complément</td>
+<td>dur sur perso frais</td>
+<td>Liquid Emotions, splinters</td>
+<td>oui</td>
+</tr>
+</tbody>
+</table></div>
+<p>Expedition est le choix sûr. Ne pas viser la « Pushed Expedition » (8 mods) sans build très solide.</p>
+</section><section class="bloc"><h2>Ligue : Conquerors of Wraeclast</h2>
+<ul>
+<li>Stronghold, armée, plus de 100 châteaux. Jusqu'à 3 <strong>commanders</strong> font des cartes pour toi (troupes + waystones + tablettes, ils prennent une part de l'or) : revenu passif, à activer tôt.</li>
+<li>Coût des troupes divisé par 2 en 1.0.0c. Azmeri (+20 % rareté) recommandé comme faction par un guide <span class="tag doubt">les sources divergent sur les noms des factions</span>.</li>
+<li>War Spoils : on prend <strong>une</strong> pile, choisir prix unitaire × quantité. Au 16/12 : Sovereign Iron, Undying Hide, Eternal Gold ~2,8 div pièce ; Auric Gold 1,3 ; Bloodvial of Komaki 1,0 ; Crimson Iron / Scarlet Hide quasi nuls.</li>
+</ul>
+</section><section class="bloc"><h2>Prix (très volatils, vérifier sur poe.ninja /poe2 ou dans le Currency Exchange)</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Date</th>
+<th>1 Divine en Exalted</th>
+<th>1 Divine en Chaos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>11/12</td>
+<td>~24</td>
+<td></td>
+</tr>
+<tr>
+<td>16/12</td>
+<td>~212-218</td>
+<td>~30</td>
+</tr>
+<tr>
+<td>18/12</td>
+<td>~265-270</td>
+<td>~18,5</td>
+</tr>
+<tr>
+<td>23/12 (poe.ninja)</td>
+<td>~298</td>
+<td>~25</td>
+</tr>
+</tbody>
+</table></div>
+<p>Les sites divergent (jusqu'à 50 % sur les objets rares à faible volume). Autres repères au 18/12 : Fracturing Orb ~2 div, Orb of Annulment ~0,26, Mirror ~1250. Omen of Light &gt; 8 div (vers le 20/12).</p>
+</section><section class="bloc"><h2>Règles d'économie (mode trade)</h2>
+<ul>
+<li>L'Exalted perd vite de la valeur : la dépenser (gear, waystones) ou la convertir, garder en Divine/Chaos.</li>
+<li>Vendre tôt ce qui baisse (orbes de base, essences communes, catalyseurs simples). Ce qui monte en général sur les 4 premières semaines : omens de craft, Ancient bones, catalyseurs raffinés, fragments de boss <span class="tag doubt">tendance des ligues passées</span>.</li>
+<li>Vente en gros au Currency Exchange (coûte de l'or) ; uniques, rares et omens sur le site/marché. Vérifier le volume avant de croire un prix.</li>
+<li>Vérifier le prix des rares avant de les vendre au PNJ. Utiliser un filtre de loot.</li>
+<li>Arnaques : se méfier des ventes de cartes/spots d'or via Discord tiers.</li>
+<li>Mesurer le gain sur une session entière, pas sur une carte chanceuse.</li>
+</ul>
+</section><section class="bloc"><h2>SSF</h2>
+<p>Pas de trade, pas de party, pas de Currency Exchange, pas de bonus de drop. Donc la valeur d'un farm = ce qu'il donne à <strong>ton</strong> build.</p>
+<ul>
+<li>Farm ciblé : Ritual (omens, uniques), Breach/Genesis Tree (bijoux, catalyseurs), Abyssal Depths (desecration), Delirium (jewels, émotions), Temple (currency Vaal), Expedition (currency brute, runes).</li>
+<li>Garder une réserve de waystones, fixer un objet visé et un plancher de ressources, avancer par sessions.</li>
+<li>Castles/War Spoils : prendre le matériau utile au slot en cours de craft.</li>
+</ul>
+</section><section class="bloc"><h2>Feuille de route type (trade)</h2>
+<ol>
+<li>Jours 1-3 (campagne, début maps) : atlas vers l'Arbiter, essences/shrines, commanders.</li>
+<li>Premier gear : Expedition alch and go.</li>
+<li>Build solide : Expedition tablettes, Abyss ou Breach.</li>
+<li>Riche : Expedition poussée, Temple, boss pinnacle, craft.
+Au 23/12, la ligue a 12 jours : partir directement de l'étape correspondant au niveau du perso.</li>
+</ol>
+</section><section class="bloc"><h2>À revérifier souvent</h2>
+<p>Patch courant, prix, nerfs (au 20/12, aucun nerf officiel des farms listés). Divergences connues : nombre de Crisis Fragments pour l'Arbiter of Ash (2 ou 3).</p>
+</section><section class="bloc"><h2>Sources</h2>
+<ul>
+<li><a href="https://cfnboost.com/blog/path-of-exile-2/guides/poe-2-1-0-patch-notes">cfnboost.com/blog/path-of-exile-2/guides/poe-2-1-0-patch-notes</a></li>
+<li><a href="https://pathofexile.gg/path-of-exile-2-patch-1-0-0-guide-summary/">pathofexile.gg/path-of-exile-2-patch-1-0-0-guide-summary/</a></li>
+<li><a href="https://outputlag.com/guides/path-of-exile-2-1-0-endgame-atlas-guide-waystones/">outputlag.com/guides/path-of-exile-2-1-0-endgame-atlas-guide-waystones/</a></li>
+<li><a href="https://domistae.github.io/poe2-leveling/poe2_endgame_guide.html">domistae.github.io/poe2-leveling/poe2_endgame_guide.html</a></li>
+<li><a href="https://insanebuild.gg/blog/path-of-exile-2/poe-2-farming-strategies/poe-2-atlas-tree-guide-1-0">insanebuild.gg/blog/path-of-exile-2/poe-2-farming-strategies/poe-2-atlas-tree-guide-1-0</a></li>
+<li><a href="https://kami-labs.fr/en/path-of-exile-2/meilleurs-farms-de-poe2-tier-list-1-0/">kami-labs.fr/en/path-of-exile-2/meilleurs-farms-de-poe2-tier-list-1-0/</a></li>
+<li><a href="https://vtomes.com/poe2/guides/1-0-farming-tier-list/">vtomes.com/poe2/guides/1-0-farming-tier-list/</a></li>
+<li><a href="https://magicfinder.io/poe2-currency-farming-guide">magicfinder.io/poe2-currency-farming-guide</a></li>
+<li><a href="https://conquestcapped.com/guides/path-of-exile-2/poe-2-currency-farming/">conquestcapped.com/guides/path-of-exile-2/poe-2-currency-farming/</a></li>
+<li><a href="https://timesaver.gg/blog/poe2-war-spoils-which-reward-to-take">timesaver.gg/blog/poe2-war-spoils-which-reward-to-take</a></li>
+<li><a href="https://kami-labs.fr/en/path-of-exile-2/economie-de-poe2-premiere-semaine/">kami-labs.fr/en/path-of-exile-2/economie-de-poe2-premiere-semaine/</a></li>
+<li><a href="https://rankedboost.com/path-of-exile-2/currency-prices/divine-orb/">rankedboost.com/path-of-exile-2/currency-prices/divine-orb/</a></li>
+<li><a href="https://poe.ninja/poe2/economy/conquerorsofwraeclast/currency/divine-orb">poe.ninja/poe2/economy/conquerorsofwraeclast/currency/divine-orb</a></li>
+</ul></section></article><article id="p-crafting" class="page" data-titre="Crafting"><h1>Crafting</h1><section class="bloc"><p>Vérifié le 23/12/2026. 1.0 sortie le 11/12/2026, dernier patch vu : 1.0.0c + hotfix (16/12).
+Sources : guides tiers + notes de patch (pas de vérification en jeu). « <span class="tag doubt">à confirmer</span> » = source unique ou contradictoire.
+Re-vérifier patch et prix avant tout craft cher.</p>
+</section><section class="bloc"><h2>1. Règles de base</h2>
+<ul>
+<li>Normal : 0 mod explicite. Magique : 1 préfixe + 1 suffixe. Rare : 3 + 3.</li>
+<li>L'ilvl de la base limite les paliers disponibles. Meilleurs paliers : souvent ilvl 82.</li>
+<li>Un même groupe de mod n'apparaît qu'une fois. Un côté plein force le mod suivant de l'autre côté.</li>
+<li>Item corrompu : presque plus rien n'est possible.</li>
+<li>Forgemaster's Bench (ex Reforging Bench) : le résultat prend l'ilvl le plus bas des entrées.</li>
+</ul>
+</section><section class="bloc"><h2>2. Monnaies</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Orbe</th>
+<th>Effet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Transmutation</td>
+<td>Normal → magique (1 mod)</td>
+</tr>
+<tr>
+<td>Augmentation</td>
+<td>+1 mod sur magique</td>
+</tr>
+<tr>
+<td>Regal</td>
+<td>Magique → rare (+1 mod)</td>
+</tr>
+<tr>
+<td>Alchemy</td>
+<td>Normal/magique → rare (4 mods)</td>
+</tr>
+<tr>
+<td>Exalted</td>
+<td>+1 mod sur rare</td>
+</tr>
+<tr>
+<td>Chaos</td>
+<td>Sur rare : retire 1 mod, en ajoute 1</td>
+</tr>
+<tr>
+<td>Annulment</td>
+<td>Retire 1 mod</td>
+</tr>
+<tr>
+<td>Divine</td>
+<td>Relance les valeurs numériques</td>
+</tr>
+<tr>
+<td>Fracturing</td>
+<td>Rare avec au moins 4 mods fracturables : verrouille 1 au hasard (les désécrés ne comptent pas, nouveau en 1.0)</td>
+</tr>
+<tr>
+<td>Chance</td>
+<td>Normal → unique ou destruction</td>
+</tr>
+<tr>
+<td>Vaal</td>
+<td>Effet imprévisible + corruption</td>
+</tr>
+<tr>
+<td>Artificer</td>
+<td>Ajoute un socket d'augment (armes martiales, wand, staff, armures)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Paliers Greater / Perfect = niveau minimum du mod ajouté :</p>
+<ul>
+<li>Transmutation, Augmentation : 44 / 70</li>
+<li>Regal, Exalted, Chaos : 35 / 50</li>
+</ul>
+<p>Ils retirent les bas paliers, sans garantir le T1. Attention : un plancher élevé peut exclure des mods voulus de bas niveau.</p>
+</section><section class="bloc"><h2>3. Essences</h2>
+<ul>
+<li>Lesser / Normal / Greater : sur <strong>magique</strong> → rare + mod garanti.</li>
+<li>Perfect : sur <strong>rare</strong>, retire 1 mod au hasard et ajoute le mod garanti.</li>
+<li>Corrompues (Hysteria, Delirium, Horror, Insanity, Abyss, Breach) : même principe, sur rare, mods spéciaux.</li>
+<li>Le mod garanti dépend du type d'item. 19 familles : Body (vie), Mind (mana), Enhancement (défenses), Flames/Ice/Electricity/Abrasion (dégâts plats), Haste (vitesse d'attaque), Alacrity (incantation), Sorcery (sorts), Battle (précision ; Perfect : +niveaux d'attaque), Seeking (crit), Command (sceptre), Insulation/Thawing/Grounding (résistances), Ruin (chaos), Infinite (attributs), Opulence (rareté).</li>
+<li>Valeurs par palier : à lire sur poe2db ou en jeu (listes trouvées datant de l'accès anticipé).</li>
+</ul>
+</section><section class="bloc"><h2>4. Omens (consommés par la prochaine action correspondante)</h2>
+<p>Sinistral = préfixe, Dextral = suffixe.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Action visée</th>
+<th>Omens obtenables</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Exalted</td>
+<td>Sinistral/Dextral (côté), Greater (2 mods), Catalysing (consomme la qualité catalyst pour favoriser son tag)</td>
+</tr>
+<tr>
+<td>Chaos</td>
+<td>Whittling (retire le mod de plus bas niveau), Sinistral/Dextral Erasure</td>
+</tr>
+<tr>
+<td>Annulment</td>
+<td>Sinistral/Dextral ; Light (retire seulement le désécré)</td>
+</tr>
+<tr>
+<td>Essence Perfect/corrompue (et Alloy)</td>
+<td>Sinistral/Dextral Crystallisation</td>
+</tr>
+<tr>
+<td>Divine</td>
+<td>Blessed (implicites seulement), Sanctification (irréversible, lire le tooltip)</td>
+</tr>
+<tr>
+<td>Chance</td>
+<td>Chance (pas de destruction), Ancients (unique de même classe)</td>
+</tr>
+<tr>
+<td>Désécration</td>
+<td>Sinistral/Dextral Necromancy, Abyssal Echoes (relance les choix 1 fois), Sovereign=Ulaman / Liege=Amanamu / Blackblooded=Kurgal (armes, bijoux), Putrefaction (jusqu'à 6 mods cachés + corruption)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sources : Ritual (tribut) ; omens d'Abyss sur rares d'Abyss, zone 65+.</p>
+<p><strong>Plus obtenables malgré ce que disent plusieurs guides « 1.0 » :</strong></p>
+<ul>
+<li>Corruption et Recombination (+ le Recombinator) : retirés en 0.5.0 (confirmé par les notes 0.5.0).</li>
+<li>Greater Annulment, Sinistral/Dextral Alchemy et Coronation : retirés en 0.3 <span class="tag doubt">à confirmer</span>.</li>
+<li>Homogenising Exaltation/Coronation : drop désactivé en 0.4 <span class="tag doubt">à confirmer</span>.</li>
+<li>Chaotic Rarity/Quantity/Monsters/Effectiveness : plus de drop en 1.0.
+Des copies anciennes peuvent encore circuler en Standard ; vérifier avant de compter dessus.</li>
+</ul>
+</section><section class="bloc"><h2>5. Désécration (Abyss)</h2>
+<ul>
+<li>Os : Jawbone (arme, carquois), Collarbone (amulette, anneau, ceinture), Rib (armure), Cranium (joyau).</li>
+<li>Gnawed : item ilvl ≤ 64. Preserved : sans limite. Ancient : mods de niveau 40+.</li>
+<li>Ajoute 1 mod caché sur un rare ; au Well of Souls, on choisit 1 parmi 3.</li>
+<li>1 seul mod désécré par item (règle 0.5, à confirmer en 1.0). Sur un item à 6 mods, un mod est retiré d'abord.</li>
+<li>Raté ? Omen of Light + Annulment, puis recommencer.</li>
+</ul>
+</section><section class="bloc"><h2>6. Nouveautés 1.0 : Forgemarks (ligue)</h2>
+<ul>
+<li>On marque un mod, puis on reforge : chaque marque devient un mod <strong>fracturé aléatoire</strong>. On choisit ce qu'on perd, pas ce qu'on gagne.</li>
+<li>Forgemark / Greater / Perfect / Upgrade :</li>
+<li>Arme, carquois : Crimson Iron / Sanguine Iron / Sovereign Iron / Sanguar Resin</li>
+<li>Armure, ceinture : Scarlet Hide / Incurable Hide / Undying Hide / Sanguar Thread</li>
+<li>Amulette, anneau : Vermilion Gold / Auric Gold / Eternal Gold / Sanguar Oil</li>
+<li>Joyau : Raw Bloodstone</li>
+<li>L'Upgrade monte le palier d'un mod sans le changer.</li>
+<li>Bloodvials (boss Sanguar, niveau 75+) : Bloodmark à la place d'un suffixe choisi, max 1 par item.</li>
+<li>Sources : trésors de châteaux, fortifications en fin de mission, boss Sanguar.</li>
+<li>Un item déjà fracturé ne peut plus être Forgemarké <span class="tag doubt">à confirmer</span>. Donc Forgemarker tôt, sur des mods qu'on aurait retirés.</li>
+</ul>
+</section><section class="bloc"><h2>7. Sockets, qualité, catalysts, corruption</h2>
+<ul>
+<li>Augments (runes, soul cores, idols) : 2 sockets sur plastron et arme 2M, 1 ailleurs. Remplaçables mais non récupérables (sauf Orb of Extraction, qui détruit l'item). Certains sont liés au socket.</li>
+<li>Masterwork Rune : améliore une rune à paliers déjà posée. 1.0 : Desert/Glacial/Storm à 12-18 % sur wand/staff.</li>
+<li>Qualité : 20 % en général (Whetstone armes, Armourer's Scrap armures).</li>
+<li>Catalysts (Breach) : qualité sur anneaux/amulettes qui augmente les mods d'un tag ; un nouveau remplace l'ancien.</li>
+<li>Flux : convertissent une résistance (1 mod au hasard depuis la 1.0).</li>
+<li>Vaal : rien, enchantement, relance de valeurs ou socket en plus. Probabilités non publiées. Architect's Orb : re-corrompt un équipement corrompu, risque de destruction.</li>
+<li>Hinekora's Lock : montre le résultat de la prochaine monnaie avant validation.</li>
+</ul>
+</section><section class="bloc"><h2>Méthodes</h2>
+<h3>Réflexes pro</h3>
+<ol>
+<li>Comparer d'abord au prix d'un item fini au marché (trade). Fixer un budget max (ex. 60 % du prix fini).</li>
+<li>Acheter la bonne base : bon ilvl (82 pour l'endgame), idéalement déjà magique avec 1 bon mod.</li>
+<li>Rater au stade magique coûte peu : jeter et reprendre.</li>
+<li>Toujours cibler le côté avec un omen quand l'autre côté est déjà bon.</li>
+<li>Ordre : Forgemark/fracture tôt → mods → désécration → qualité et augments → Divine → Vaal en dernier (ou jamais).</li>
+</ol>
+<h3>Niveau 0 : campagne</h3>
+<ul>
+<li>Base blanche ou bleue → Transmutation, Augmentation, Regal ou Essence → Exalted si utile.</li>
+<li>Priorités : dégâts de l'arme, vitesse de déplacement aux bottes, résistances et vie.</li>
+<li>Ne pas dépenser Divine, omens ni orbes Perfect.</li>
+</ul>
+<h3>Niveau 1 : début d'endgame (petit budget)</h3>
+<ul>
+<li>Base magique ilvl 75-82 avec le mod clé → Greater Essence → Exalted (Greater de préférence).</li>
+<li>Ou Alchemy sur bases bon marché : 4 mods pour environ 1 Ex, moins cher que la voie pas à pas.</li>
+<li>Exemples chiffrés (prix de début de ligue, vite périmés) : bottes 30 %+ et résistances 15-35 Ex ; wand +2 aux sorts 70-110 Ex.</li>
+</ul>
+<h3>Niveau 2 : rare solide (dizaines à centaines d'Ex)</h3>
+<ol>
+<li>Base ilvl 82 magique avec un T1/T2.</li>
+<li>Essence Greater (ou Regal si on réserve la place d'une Essence Perfect).</li>
+<li>Exalted + Omen Sinistral ou Dextral pour remplir le côté visé.</li>
+<li>Mauvais mod : Annulment + omen de côté, puis Exalted de nouveau.</li>
+<li>Essence Perfect + Crystallisation pour placer le mod exclusif sans toucher le bon côté.</li>
+<li>Os de désécration + Necromancy + Abyssal Echoes pour le dernier slot.</li>
+<li>Qualité, sockets, runes.</li>
+</ol>
+<h3>Niveau 3 : haut de gamme</h3>
+<ul>
+<li>Fracture : poser le mod T1, avoir exactement 4 mods fracturables, Fracturing Orb = 25 % sur le bon. Rentable seulement si la base ratée reste vendable ou pas chère.</li>
+<li>Perfect Transmutation/Augmentation (niveau 70+) sur base 82 pour partir de hauts paliers.</li>
+<li>Perfect Chaos + Whittling : remplace le mod le plus faible par un mod niveau 50+. Vérifier d'abord lequel a le plus bas niveau.</li>
+<li>Sinistral/Dextral Erasure + Chaos quand un côté est parfait.</li>
+<li>Catalysing Exaltation sur bijoux avec la qualité du tag voulu.</li>
+<li>Sovereign/Liege/Blackblooded pour les mods désécrés de faction.</li>
+<li>Upgrading Forgemarks (Resin/Thread/Oil) sur le mod à monter d'un palier.</li>
+<li>Divine à la fin (Blessed pour les implicites seuls). Vaal seulement si l'item corrompu raté reste acceptable.</li>
+</ul>
+<h3>Poids des mods (estimations communautaires, GGG ne les publie pas)</h3>
+<p>Chance = poids des paliers voulus / poids total des paliers encore possibles.
+Courants (1000) : vie, mana, défenses, vitesse de déplacement, résistances feu/froid/foudre, attributs. Rares : chaos (250), crit haut palier (100-125).
+T1 % dégâts physiques : poids 25, contre 1000 pour les bas paliers.</p>
+<p>Exemple, bottes évasion ilvl 82, obtenir 35 % de vitesse :</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Méthode</th>
+<th>Chance par essai</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Exalted</td>
+<td>~1,2 %</td>
+</tr>
+<tr>
+<td>Exalted + Sinistral</td>
+<td>~3,6 %</td>
+</tr>
+<tr>
+<td>Perfect Exalted + Sinistral</td>
+<td>~14 %</td>
+</tr>
+<tr>
+<td>Perfect Transmutation + Augmentation</td>
+<td>~50 % (calcul du guide, à confirmer)</td>
+</tr>
+<tr>
+<td>Leçon : pour un préfixe clé, le faire au stade magique avec des orbes Perfect, ou acheter la base qui l'a déjà.</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h3>Bases (niveau requis ~79-80)</h3>
+<ul>
+<li>Armures : Str Warlord Cuirass ; Dex Corsair Coat (5 % vitesse) ; Int Feathered Raiment. Variantes à plus de défense sans implicite : Abyssal Cuirass, Slipstrike Vest, Vile Robe.</li>
+<li>Bottes : Tasalian Greaves / Drakeskin Boots / Sekhema Sandals.</li>
+<li>Armes : Fanatic Bow, Siege ou Gemini Crossbow, Grand Spear, Fortified Hammer, Ruination Maul, Aegis Quarterstaff, Crescent Dagger.</li>
+<li>Caster : Dueling Wand (61), Ravenous Staff (65), Tasalian Focus, Hallowed Sceptre (61).</li>
+<li>Bijoux : Ruby/Sapphire/Topaz Ring (résistances), Bloodstone (vie), ceinture selon besoin.</li>
+</ul>
+<h3>Changements 1.0 à connaître (casters)</h3>
+<p>Niveaux de gemmes abaissés et passés en préfixes : staff +4 (tous) / +5 (un tag), wand +3 / +4, focus +1.</p>
+<h3>À vérifier en jeu / incertain</h3>
+<ul>
+<li>Alloys (ligue précédente) : encore obtenables ou non.</li>
+<li>Recettes de niveau 2-3 : logique de craft déduite des mécaniques, non testée en 1.0.</li>
+</ul>
+<h3>Sources</h3>
+<ul>
+<li><a href="https://www.poe2way.com/patch-notes/1.0.0/en">poe2way.com/patch-notes/1.0.0/en</a></li>
+<li><a href="https://outputlag.com/guides/path-of-exile-2-1-0-patch-notes-changes/">outputlag.com/guides/path-of-exile-2-1-0-patch-notes-changes/</a></li>
+<li><a href="https://poe2crafting.com/guides/poe2-greater-perfect-orbs">poe2crafting.com/guides/poe2-greater-perfect-orbs</a></li>
+<li><a href="https://poe2crafting.com/guides/poe2-desecration-abyssal-bones">poe2crafting.com/guides/poe2-desecration-abyssal-bones</a></li>
+<li><a href="https://poe2source.com/learn/poe2/crafting/omens">poe2source.com/learn/poe2/crafting/omens</a></li>
+<li><a href="https://raw.githubusercontent.com/SidiaDevelopment/poe2-patch/main/patchnotes-0.5.0-raw.md">raw.githubusercontent.com/SidiaDevelopment/poe2-patch/main/patchnotes-0.5.0-raw.md</a></li>
+<li><a href="https://pathofexile.gg/conquerors-of-wraeclast-reforging-guide/">pathofexile.gg/conquerors-of-wraeclast-reforging-guide/</a></li>
+<li><a href="https://conquestcapped.com/guides/path-of-exile-2/mod-weights/">conquestcapped.com/guides/path-of-exile-2/mod-weights/</a> et /item-bases/</li>
+<li><a href="https://domistae.github.io/poe2-leveling/poe2_crafting_codex.html">domistae.github.io/poe2-leveling/poe2_crafting_codex.html</a></li>
+<li><a href="https://allthings.how/path-of-exile-2-crafting-guide/">allthings.how/path-of-exile-2-crafting-guide/</a></li>
+</ul></section></article><article id="p-meta" class="page" data-titre="Méta et prix"><h1>Méta et prix</h1><section class="bloc"><p>Softcore trade, 124 022 personnages. Les % indiquent la popularité, pas la puissance.
+Sources : <a href="https://poe.ninja/poe2/builds/conquerorsofwraeclast">poe.ninja/poe2/builds/conquerorsofwraeclast</a> et <a href="https://poe.ninja/poe2/economy/conquerorsofwraeclast/currency">poe.ninja/poe2/economy/conquerorsofwraeclast/currency</a></p>
+</section><section class="bloc"><h2>Ascendances</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Ascendance</th>
+<th>SC</th>
+<th>HC</th>
+<th>SSF</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Master at Arms (Duelist)</td>
+<td>23 %</td>
+<td>14 %</td>
+<td>23 %</td>
+</tr>
+<tr>
+<td>Acolyte of Chayula</td>
+<td>14 %</td>
+<td>11 %</td>
+<td>7 %</td>
+</tr>
+<tr>
+<td>Infiltrator</td>
+<td>9 %</td>
+<td>5 %</td>
+<td>7 %</td>
+</tr>
+<tr>
+<td>Gemling Legionnaire</td>
+<td>6 %</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Deadeye / Infernalist</td>
+<td>6 % / 5 %</td>
+<td>- / 8 %</td>
+<td>- / 5 %</td>
+</tr>
+<tr>
+<td>Knight / Titan / Assassin</td>
+<td>5 % chacun</td>
+<td>Titan 9 %</td>
+<td>Titan 13 %</td>
+</tr>
+</tbody>
+</table></div>
+</section><section class="bloc"><h2>Tous personnages (top 4 de chaque liste)</h2>
+<ul>
+<li>Compétences : Engage 25 %, Eviscerate 22 %, Sandblast 21 %, Shroud 16 %.</li>
+<li>Spirit : Wind Dancer 28 %, Berserk 25 %, Ghost Dance 24 %, Blasphemy 23 %.</li>
+<li>90 % sans critique ; Physical 51 %, Fire 41 %, Cold 27 %.</li>
+<li>Armes : deux épées à 2 mains 15 %, arc 13 %, deux dagues 12 %, bâton 6 %.</li>
+<li>Keystone/passif : Giant's Blood 30 %.</li>
+</ul>
+</section><section class="bloc"><h2>Master at Arms</h2>
+<ul>
+<li>Engage 83 %, Eviscerate 80 %, Sandblast 76 %, Infernal Cry 42 %.</li>
+<li>Spirit : Blood of the Arena 80 %, Berserk 64 %, Scavenged Plating 52 %, War Banner 44 %.</li>
+<li>Armes : deux épées à 2 mains 64 %, épée 2M + bouclier 13 %.</li>
+<li>100 % sans critique, 90 % Physical.</li>
+<li>Passifs : Formative Years 100 %, Manifold Master 100 %, Traditions of Combat 98 %, Defensive Styles 98 %.</li>
+<li>Anoint : Bestial Rage 24 %, Fervour 20 %.</li>
+</ul>
+</section><section class="bloc"><h2>Prix (poe.ninja)</h2>
+<ul>
+<li>1 Divine = 298 Exalted = 25 Chaos. Exalted -27 % et Divine/Chaos -17 % sur 7 jours.</li>
+<li>En Divine : Mirror ~2000, Hinekora's Lock ~479, Perfect Chaos 2,8, Perfect Exalted 2,7, Fracturing 2,6.</li>
+<li>En Chaos : Vaal Cultivation 20, Perfect Jeweller's 12, Annulment 11.</li>
+</ul></section></article><article id="p-outils" class="page" data-titre="Outils"><h1>Outils</h1><section class="bloc"><p>Relevé le 23/12/2026, PoE2 1.0.0c.</p>
+</section><section class="bloc"><h2>Règles GGG (doc développeur, fait foi)</h2>
+<p>Source : <a href="https://www.pathofexile.com/developer/docs/index">pathofexile.com/developer/docs/index</a> (copie lue datée du 23/12/2026)</p>
+<ul>
+<li>Applications indépendantes du jeu : « permises, sans être encouragées ».</li>
+<li>Applications qui interagissent avec le jeu ou ses fichiers : interdites, résiliation immédiate du compte.</li>
+<li>Macros : déclenchées à la main, une seule action de jeu par appui ; pas de timer ni de déclenchement sur lecture d'écran.</li>
+<li>Lecture écran / presse-papiers / logs : tolérée si l'utilisateur sait ce qui est fait ; écran et presse-papiers : une fois par appui manuel.</li>
+<li>Appels d'API non documentées : contraires à la section 7i. Certains vérificateurs de prix s'appuient sur le site de commerce ; leur statut exact n'est pas écrit sur cette page.</li>
+</ul>
+</section><section class="bloc"><h2>À utiliser</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Outil</th>
+<th>Apport</th>
+<th>Licence</th>
+<th>Activité</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PathOfBuildingCommunity/PathOfBuilding-PoE2</td>
+<td>calcul de build (DPS, défenses)</td>
+<td>non détectée par GitHub</td>
+<td>v0.26.0 (14/12), mise à jour 23/12</td>
+</tr>
+<tr>
+<td>NeverSinkDev/NeverSink-Filter-for-PoE2 (+ filterblade.xyz)</td>
+<td>filtre de loot</td>
+<td>MIT</td>
+<td>18/12</td>
+</tr>
+<tr>
+<td>Kvan7/Exiled-Exchange-2</td>
+<td>prix d'un objet en un raccourci (Windows)</td>
+<td>voir LICENSE</td>
+<td>version vue 0.16.3 (page lue fin 11/2026, à revérifier)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Télécharger uniquement depuis le dépôt officiel. EE2 : kvan7.github.io/Exiled-Exchange-2/download ou ses releases.</p>
+</section><section class="bloc"><h2>Options</h2>
+<ul>
+<li>Sidekick-Poe/Sidekick (MIT, 22/12) : alternative à EE2.</li>
+<li>Lailloken/Exile-UI (MIT, 18/12) : overlay de confort. Vérifier chaque fonction face aux règles ci-dessus.</li>
+<li>andyanthoine/LazyPoe2 (GPL-3.0, 23/12) : overlay de craft (tiers, chances des mods).</li>
+<li>Dboire9/POE2_HTC (AGPL-3.0, 23/12) : optimiseur de craft dans le navigateur, coût attendu.</li>
+</ul>
+</section><section class="bloc"><h2>Données et ressources pour vérifier un build</h2>
+<ul>
+<li>repoe-fork/poe2 (MIT, 23/12) : données du jeu en JSON (mods, bases, gemmes) pour vérifier un craft.</li>
+<li>grindinggear/poe2-skilltree-export (officiel GGG) : arbre passif.</li>
+<li>Swih/pob-verdict (MIT, petit projet) : serveur MCP, un assistant IA lit le build dans le PoB local ; annonce ni compte ni cookies. Code non audité.</li>
+</ul>
+</section><section class="bloc"><h2>À éviter</h2>
+<ul>
+<li>Révélation de carte, dézoom, lecture mémoire (ex. « map-reveal-zoom-out », GameHelper2) : interagissent avec le jeu, risque de ban.</li>
+<li>Dépôts « cheat / bot / ESP », et dépôts de comptes inconnus très étoilés au nom générique : risque de logiciel malveillant (soupçon, non vérifié).</li>
+</ul>
+<p>Licences et dates : API de recherche GitHub. Code des outils non audité.</p></section></article>
+<footer><p>Notes personnelles rédigées à partir de guides tiers et des notes officielles, sans test en jeu. Site non affilié à Grinding Gear Games.</p></footer>
+</main>
+<script>
+(()=>{
+document.documentElement.classList.add('js');
+const q=document.getElementById('q'),pages=[...document.querySelectorAll('.page')],liens=[...document.querySelectorAll('nav a')];
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+function montrer(){
+  const mot=norm(q.value.trim()),ici=location.hash.slice(1),courant=pages.some(p=>p.id==='p-'+ici)?ici:'accueil';
+  let total=0;
+  for(const p of pages){
+    let n=0;
+    for(const b of p.querySelectorAll('.bloc')){const ok=!mot||norm(b.textContent).includes(mot);b.hidden=!ok;if(ok)n++}
+    total+=n;
+    p.classList.toggle('on',mot?n>0:p.id==='p-'+courant);
+  }
+  liens.forEach(a=>!mot&&a.hash==='#'+courant?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  document.getElementById('rien').hidden=!mot||total>0;
+}
+q.addEventListener('input',()=>{montrer();scrollTo(0,0)});
+addEventListener('hashchange',()=>{q.value='';montrer();scrollTo(0,0)});
+montrer();
+})();
+</script>
+</body>
+</html>

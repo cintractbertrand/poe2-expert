@@ -44,6 +44,12 @@ th{color:var(--or)}
 .sommaire b{display:block;font-family:var(--titre);font-size:1.15rem;color:var(--or)} .sommaire span{color:var(--doux)}
 .legende,footer{color:var(--doux);font-size:.9rem}
 .js .page{display:none} .js .page.on{display:block}
+details.guide{background:var(--carte);border:1px solid var(--trait);border-radius:6px;padding:0 12px;margin:.6em 0}
+details.guide>summary{cursor:pointer;padding:10px 0;color:var(--encre)}
+details.guide summary b{color:var(--or)}
+h2[id]{scroll-margin-top:110px}
+.classes a{display:inline-block;border:1px solid var(--trait);border-radius:16px;padding:2px 10px;margin:3px 2px;cursor:pointer;color:var(--guide)}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--carte);border:1px solid var(--trait);border-radius:6px;padding:8px;font-size:.82rem}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -74,6 +80,8 @@ function montrer(){
   liens.forEach(a=>!mot&&a.hash==='#'+courant?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
   document.getElementById('rien').hidden=!mot||total>0;
 }
+document.querySelectorAll('[data-vers]').forEach(a=>{a.tabIndex=0;a.setAttribute('role','button');const va=()=>document.getElementById(a.dataset.vers).scrollIntoView();a.addEventListener('click',va);a.addEventListener('keydown',e=>{if(e.key==='Enter')va()})});
+q.addEventListener('input',()=>{const mot=norm(q.value.trim());document.querySelectorAll('details.guide').forEach(d=>d.open=mot.length>2&&norm(d.textContent).includes(mot))});
 q.addEventListener('input',()=>{montrer();scrollTo(0,0)});
 addEventListener('hashchange',()=>{q.value='';montrer();scrollTo(0,0)});
 montrer();

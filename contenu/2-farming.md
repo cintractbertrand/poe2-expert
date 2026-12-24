@@ -1,6 +1,56 @@
 # Farming
 
-Mis à jour le 23/12/2026 au soir. Version 1.0.0c, ligue Conquerors of Wraeclast. Guides et annonces de créateurs, rien n'a été testé en jeu : les gains sont les leurs et souvent optimistes.
+Guide général relevé le 23/12/2026, avant la 1.0.1. Version 1.0.0c, ligue Conquerors of Wraeclast. Guides et annonces de créateurs, rien n'a été testé en jeu : les gains sont les leurs et souvent optimistes.
+
+## Deadeye Ice Shot niveau 90 (trade)
+
+Mis à jour le 24/12 après le patch 1.0.1. Les notes 1.0.1 consultées ne citent ni Ice Shot, ni Deadeye, ni les arcs. La baisse date de la 1.0 : Ice Shot tire 7 éclats fixes (avant 8 à 11), et le critique a presque disparu de l'arbre.
+
+### Si tu meurs en T15, dans cet ordre
+1. Résistances élémentaires à 75 %, chaos entre 30 et 50 %.
+2. Passe en hybride vie, évasion et energy shield : casque avec 450 à 500 d'energy shield, plastron avec le plus d'évasion possible.
+3. Ghost Dance pour récupérer l'energy shield, Herald of Ice et Freezing Mark pour geler avant qu'on te touche.
+4. Bottes à 35 % de vitesse de déplacement.
+5. Si tu portes The Deepest Tower, Ming's Heart, Heatshiver ou The Three Dragons : ils donnent des dégâts mais retirent de la survie (-12 à -35 % d'EHP, mesuré sur 16 builds seulement).
+
+### Repères des meilleurs Deadeye Ice Shot
+Les 100 plus hauts niveaux affichés par poe.ninja (98 à 100), relevé du 24/12. Ce sont des persos très équipés : des cibles, pas des minimums.
+
+| Mesure | Médiane | La moitié se situe entre |
+|---|---|---|
+| Vie | environ 1 600 | 1 500 et 1 750 |
+| Energy shield | environ 2 800 | 2 000 et 3 250 |
+| EHP (calcul poe.ninja) | environ 28 000 | 17 000 et 42 000 |
+
+- Sans critique : 99 %.
+- Supports d'Ice Shot : Elemental Armament II (100 %), Ice Bite II (93 %), Rapid Attacks II (81 %), Fork (77 %).
+- Autres compétences : Herald of Ice (99 %), Snipe (91 %), Blazing Vortex (91 %). Esprit : Mirage Deadeye (96 %), Ghost Dance (73 %).
+
+### Quoi farmer
+
+| Ton perso | Farm | Pourquoi |
+|---|---|---|
+| meurt en T15 | T11 à T14, Grand Expedition « alch and go » ou essences | Peu de mise, tu finances le stuff |
+| tient en T15 | Grand Expedition « alch and go » ou Abyss | Abyss profite du clear à l'arc |
+| solide en T15-T16 | Breach ou Expedition avec Logbooks | Plus de rendement, plus de danger |
+| très équipé | Boss pinnacle avec Snipe, Expedition poussée | Demande du monocible et de la survie |
+
+Ce tableau est un avis tiré des guides, pas un test en jeu.
+
+### En trade : quoi acheter
+- D'abord ce qui empêche de mourir (résistances, casque energy shield, plastron), puis les dégâts.
+- Pour les dégâts : l'arc (% physique, froid plat, vitesse d'attaque, niveaux de projectiles), puis le carquois, les gants et les anneaux.
+- Headhunter est optionnel : à laisser pour plus tard.
+- La 1.0.1 améliore les mods offensifs des bijoux, et un Divine Orb peut mettre à jour tes anciens anneaux et amulettes. Vérifie avant d'en racheter.
+
+Sources : [poe.ninja, Deadeye Ice Shot](https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Deadeye&skills=Ice+Shot) · https://sanctumbuilds.com/b/ice-shot-deadeye · https://exilebuild.com/builds/skill/ice-shot · https://kami-labs.fr/en/path-of-exile-2/builds-path-of-exile-2/build-rodeuse-ice-shot-deadeye-saison-1-0/ · https://patchbot.io/games/path-of-exile-2/articles/2837-101-patch-notes · https://allthings.how/path-of-exile-2-1-0-1-patch-notes/
+
+## Patch 1.0.1 : ce qui touche le farming
+- Commanders : moins de puissance requise pour lancer des maps, et ils reprennent seuls une map en attente.
+- Sevira : 50 % de vie en plus, butin corrigé au niveau des autres boss pinnacle.
+- Essences Sanguar plus fortes et plus rentables.
+- Warlords : appelables seulement en T15 et plus.
+- Les prix et les annonces de gains ci-dessous datent d'avant ce patch.
 
 ## Au niveau 90 et plus
 

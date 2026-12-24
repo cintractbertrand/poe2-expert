@@ -2,6 +2,8 @@
 
 Relevé le 23/12/2026, PoE2 1.0.0c.
 
+Inventaire complet des projets PoE2 sur GitHub : voir l'[onglet GitHub](#github).
+
 ## Règles GGG (doc développeur, fait foi)
 Source : https://www.pathofexile.com/developer/docs/index (copie lue datée du 23/12/2026)
 - Applications indépendantes du jeu : « permises, sans être encouragées ».

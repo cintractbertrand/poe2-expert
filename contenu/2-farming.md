@@ -52,6 +52,27 @@ Sources : [poe.ninja, Deadeye Ice Shot](https://poe.ninja/poe2/builds/conquerors
 - Warlords : appelables seulement en T15 et plus.
 - Les prix et les annonces de gains ci-dessous datent d'avant ce patch.
 
+## Petits gains faciles (trade)
+
+À faire en plus de ton farm, sans build particulier. Prix relevés sur poe.ninja le 24/12, avec 1 Divine = 25 Chaos = 298 Exalted. Ils bougent vite.
+
+| Quoi | Comment | Prix au 24/12 |
+|---|---|---|
+| Objets « Superior » | Ramasse-les et démonte-les à l'établi | 20 Armourer's Scraps ou Whetstones : environ 4 Chaos |
+| Gemmes Uncut Spirit niveau 8 | Ne les vends pas au PNJ | environ 1,1 Divine |
+| Autres petites Uncut | Compare avant de vendre | Spirit 4 : 2 Chaos ; Skill 7 : 1 Chaos ; Support 5 : 0,5 Chaos |
+| Uncut Skill ou Spirit niveau 20 | Grand Expeditions en T15 | 3,5 à 3,7 Divines |
+| Bases blanches exceptionnelles (socket ou qualité en plus) | Maps 75+, nœud Environment of the Exceptional | selon la base, vérifie au marché |
+| Forgemarks rares | Ligue : châteaux | Sovereign Iron, Eternal Gold, Undying Hide : environ 4,8 Divines |
+| Autres monnaies de ligue | Vends ce que tu n'utilises pas | Auric Gold 1,8 Divine ; Bloodvials 1 à 14 Chaos ; Incurable Hide 9 Chaos |
+| Essences en stock | Vends-les | Perfect Essence of Battle 2,8 Chaos ; Greater Essence of Abrasion 0,25 Chaos |
+
+- Des flacons à charges par seconde et quantité récupérée, et des épées ou dagues à gros % de dégâts physiques, peuvent valoir cher. Les prix annoncés n'ont pas pu être vérifiés : cherche l'équivalent sur le marché avant de jeter.
+- Recombiner 3 Perfect Essences pour en obtenir une autre est un pari, non vérifié en 1.0.
+- N'achète pas de monnaie contre de l'argent réel : GGG l'interdit et ton compte peut être banni.
+
+Prix : https://poe.ninja/poe2/economy/conquerorsofwraeclast/currency
+
 ## Au niveau 90 et plus
 
 À ce niveau, farme d'abord la currency : l'XP vient en plus, et lentement.

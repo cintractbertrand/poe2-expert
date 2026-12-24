@@ -50,7 +50,7 @@ th{color:var(--or)}
 <body>
 <header><div class="barre">
 <input id="q" type="search" placeholder="Chercher : omen, shock, Expedition…" aria-label="Chercher dans toutes les pages">
-<nav><a href="#accueil">Accueil</a><a href="#mecaniques">Mécaniques</a><a href="#farming">Farming</a><a href="#crafting">Crafting</a><a href="#meta">Méta</a><a href="#outils">Outils</a></nav>
+<nav><a href="#accueil">Accueil</a><a href="#mecaniques">Mécaniques</a><a href="#farming">Farming</a><a href="#crafting">Crafting</a><a href="#meta">Méta</a><a href="#outils">Outils</a><a href="#mods">Mods</a></nav>
 </div></header>
 <main>
 <p id="rien" hidden>Aucun résultat. Essaie un mot plus court ou le terme anglais du jeu.</p>
@@ -63,11 +63,12 @@ th{color:var(--or)}
   <div><dt>1 Divine</dt><dd>298 Exalted</dd></div>
   <div><dt>1 Divine</dt><dd>25 Chaos</dd></div>
 </dl>
-<p class="alerte">Le patch 1.0.1 est sorti le 23/12 au soir. Seule la partie Farming le prend en compte. Les prix bougent vite et le jeu vient de sortir. Vérifie le patch et <a href="https://poe.ninja/poe2/economy/conquerorsofwraeclast/currency">poe.ninja</a> avant un gros achat ou un craft cher.</p>
+<p class="alerte">Le patch 1.0.1 est sorti le 23/12 au soir. Les parties Farming, Crafting et Mods le prennent en compte. Les prix bougent vite et le jeu vient de sortir. Vérifie le patch et <a href="https://poe.ninja/poe2/economy/conquerorsofwraeclast/currency">poe.ninja</a> avant un gros achat ou un craft cher.</p>
 <ul class="sommaire">
   <li><a href="#mecaniques"><b>Mécaniques</b><span>Dégâts, altérations, défenses, classes, endgame</span></a></li>
   <li><a href="#farming"><b>Farming</b><span>Progression, atlas, stratégies, économie, SSF</span></a></li>
   <li><a href="#crafting"><b>Crafting</b><span>Orbes, essences, omens, méthodes par budget</span></a></li>
+  <li><a href="#mods"><b>Mods par objet</b><span>Paliers T1 et ilvl requis, arc, carquois, armures, bijoux</span></a></li>
   <li><a href="#meta"><b>Méta et prix</b><span>Ascendances et compétences les plus jouées</span></a></li>
   <li><a href="#outils"><b>Outils</b><span>Calcul de build, filtre de loot, règles GGG</span></a></li>
 </ul>
@@ -805,13 +806,19 @@ Sources : <a href="https://maxroll.gg/poe2/getting-started/defence-guide">maxrol
 </ul></section></article><article id="p-crafting" class="page" data-titre="Crafting"><h1>Crafting</h1><section class="bloc"><p>Vérifié le 23/12/2026. 1.0 sortie le 11/12/2026, dernier patch vu : 1.0.0c + hotfix (16/12).
 Sources : guides tiers + notes de patch (pas de vérification en jeu). « <span class="tag doubt">à confirmer</span> » = source unique ou contradictoire.
 Re-vérifier patch et prix avant tout craft cher.</p>
+<p>Ajouts du 24/12 (patch 1.0.1), tirés de projets GitHub de craft (liste en fin de page). Les paliers par objet sont dans l’onglet <a href="#mods">Mods</a>.</p>
 </section><section class="bloc"><h2>1. Règles de base</h2>
 <ul>
 <li>Normal : 0 mod explicite. Magique : 1 préfixe + 1 suffixe. Rare : 3 + 3.</li>
 <li>L'ilvl de la base limite les paliers disponibles. Meilleurs paliers : souvent ilvl 82.</li>
 <li>Un même groupe de mod n'apparaît qu'une fois. Un côté plein force le mod suivant de l'autre côté.</li>
 <li>Item corrompu : presque plus rien n'est possible.</li>
-<li>Forgemaster's Bench (ex Reforging Bench) : le résultat prend l'ilvl le plus bas des entrées.</li>
+<li>
+<p>Forgemaster's Bench (ex Reforging Bench) : le résultat prend l'ilvl le plus bas des entrées.</p>
+</li>
+<li>
+<p>Patch 1.0.1 : valeurs de dégâts élémentaires et chaos des anneaux et de dégâts des sorts des amulettes relevées. Un objet existant ne les prend qu’avec un Divine.</p>
+</li>
 </ul>
 </section><section class="bloc"><h2>2. Monnaies</h2>
 <div class="scroll"><table>
@@ -884,6 +891,9 @@ Re-vérifier patch et prix avant tout craft cher.</p>
 <li>Perfect : sur <strong>rare</strong>, retire 1 mod au hasard et ajoute le mod garanti.</li>
 <li>Corrompues (Hysteria, Delirium, Horror, Insanity, Abyss, Breach) : même principe, sur rare, mods spéciaux.</li>
 <li>Le mod garanti dépend du type d'item. 19 familles : Body (vie), Mind (mana), Enhancement (défenses), Flames/Ice/Electricity/Abrasion (dégâts plats), Haste (vitesse d'attaque), Alacrity (incantation), Sorcery (sorts), Battle (précision ; Perfect : +niveaux d'attaque), Seeking (crit), Command (sceptre), Insulation/Thawing/Grounding (résistances), Ruin (chaos), Infinite (attributs), Opulence (rareté).</li>
+<li>Un seul mod « artisanal » par objet : Essence, Perfect Essence et Alloy comptent ensemble. La rune Astrid’s Creativity en permet un second. (source : guide de POE2_HTC)</li>
+<li>Alloy : agit comme une Perfect Essence (sur rare, mod garanti).</li>
+<li>Si le côté visé est plein, la Perfect Essence ou l’Alloy retire un mod de ce côté.</li>
 <li>Valeurs par palier : à lire sur poe2db ou en jeu (listes trouvées datant de l'accès anticipé).</li>
 </ul>
 </section><section class="bloc"><h2>4. Omens (consommés par la prochaine action correspondante)</h2>
@@ -926,12 +936,12 @@ Re-vérifier patch et prix avant tout craft cher.</p>
 </tr>
 </tbody>
 </table></div>
+<p>Deux omens opposés (Sinistral et Dextral) ne peuvent pas être actifs en même temps.</p>
 <p>Sources : Ritual (tribut) ; omens d'Abyss sur rares d'Abyss, zone 65+.</p>
 <p><strong>Plus obtenables malgré ce que disent plusieurs guides « 1.0 » :</strong></p>
 <ul>
 <li>Corruption et Recombination (+ le Recombinator) : retirés en 0.5.0 (confirmé par les notes 0.5.0).</li>
-<li>Greater Annulment, Sinistral/Dextral Alchemy et Coronation : retirés en 0.3 <span class="tag doubt">à confirmer</span>.</li>
-<li>Homogenising Exaltation/Coronation : drop désactivé en 0.4 <span class="tag doubt">à confirmer</span>.</li>
+<li>Greater Annulment, Sinistral/Dextral Alchemy et Coronation, Homogenising Exaltation/Coronation : plus obtenables depuis la 0.3 ou la 0.4 (LazyPoe2 les retire aussi de ses crafts).</li>
 <li>Chaotic Rarity/Quantity/Monsters/Effectiveness : plus de drop en 1.0.
 Des copies anciennes peuvent encore circuler en Standard ; vérifier avant de compter dessus.</li>
 </ul>
@@ -940,7 +950,7 @@ Des copies anciennes peuvent encore circuler en Standard ; vérifier avant de co
 <li>Os : Jawbone (arme, carquois), Collarbone (amulette, anneau, ceinture), Rib (armure), Cranium (joyau).</li>
 <li>Gnawed : item ilvl ≤ 64. Preserved : sans limite. Ancient : mods de niveau 40+.</li>
 <li>Ajoute 1 mod caché sur un rare ; au Well of Souls, on choisit 1 parmi 3.</li>
-<li>1 seul mod désécré par item (règle 0.5, à confirmer en 1.0). Sur un item à 6 mods, un mod est retiré d'abord.</li>
+<li>1 seul mod désécré par item. Sur un item à 6 mods, un mod est retiré d'abord.</li>
 <li>Raté ? Omen of Light + Annulment, puis recommencer.</li>
 </ul>
 </section><section class="bloc"><h2>6. Nouveautés 1.0 : Forgemarks (ligue)</h2>
@@ -954,7 +964,9 @@ Des copies anciennes peuvent encore circuler en Standard ; vérifier avant de co
 <li>L'Upgrade monte le palier d'un mod sans le changer.</li>
 <li>Bloodvials (boss Sanguar, niveau 75+) : Bloodmark à la place d'un suffixe choisi, max 1 par item.</li>
 <li>Sources : trésors de châteaux, fortifications en fin de mission, boss Sanguar.</li>
-<li>Un item déjà fracturé ne peut plus être Forgemarké <span class="tag doubt">à confirmer</span>. Donc Forgemarker tôt, sur des mods qu'on aurait retirés.</li>
+<li>Un Forgemark de base ne marche que jusqu’à l’ilvl 64. Greater : mods de niveau 35+, Perfect : 50+, sans limite d’ilvl.</li>
+<li>Un mod désécré ne peut pas être marqué <span class="tag doubt">à confirmer</span>.</li>
+<li>Un item déjà fracturé ne peut plus être Forgemarké (selon poe2db). Donc Forgemarker tôt, sur des mods qu'on aurait retirés.</li>
 </ul>
 </section><section class="bloc"><h2>7. Sockets, qualité, catalysts, corruption</h2>
 <ul>
@@ -1058,6 +1070,39 @@ T1 % dégâts physiques : poids 25, contre 1000 pour les bas paliers.</p>
 <li>Alloys (ligue précédente) : encore obtenables ou non.</li>
 <li>Recettes de niveau 2-3 : logique de craft déduite des mécaniques, non testée en 1.0.</li>
 </ul>
+</section><section class="bloc"><h2>Outils de craft (GitHub)</h2>
+<p>Relevé le 24/12/2026. Lus, pas testés en jeu ; code non audité. Vérifie les <a href="#outils">règles GGG</a> avant d’installer.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Projet</th>
+<th>À quoi il sert</th>
+<th>Licence</th>
+<th>Attention</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/Dboire9/POE2_HTC">POE2_HTC</a> (<a href="https://poe2htc.com">poe2htc.com</a>)</td>
+<td>Dans le navigateur, rien à installer : route de craft, chances par étape, coût moyen aux prix poe.ninja</td>
+<td>AGPL-3.0</td>
+<td>Les poids des mods sont communautaires, et une partie est déduite pour la 1.0 (arcs compris). Traite les % comme des estimations.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/andyanthoine/lazypoe2">LazyPoe2</a></td>
+<td>Overlay Windows en français : paliers, mods encore possibles, effet de chaque orbe, prix</td>
+<td>GPL-3.0</td>
+<td>Lit le presse-papiers et l’écran, interroge une API de trade non documentée. Laisse désactivé « Travel to hideout ».</td>
+</tr>
+<tr>
+<td><a href="https://github.com/repoe-fork/poe2">repoe-fork/poe2</a></td>
+<td>Données du jeu en JSON ; source de l’onglet <a href="#mods">Mods</a></td>
+<td>MIT</td>
+<td>Pas de poids de tirage.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Beaucoup d’autres projets de craft existent sur GitHub ; la plupart sont récents et peu suivis.</p>
 <h3>Sources</h3>
 <ul>
 <li><a href="https://www.poe2way.com/patch-notes/1.0.0/en">poe2way.com/patch-notes/1.0.0/en</a></li>
@@ -1203,7 +1248,1505 @@ Sources : <a href="https://poe.ninja/poe2/builds/conquerorsofwraeclast">poe.ninj
 <li>Révélation de carte, dézoom, lecture mémoire (ex. « map-reveal-zoom-out », GameHelper2) : interagissent avec le jeu, risque de ban.</li>
 <li>Dépôts « cheat / bot / ESP », et dépôts de comptes inconnus très étoilés au nom générique : risque de logiciel malveillant (soupçon, non vérifié).</li>
 </ul>
-<p>Licences et dates : API de recherche GitHub. Code des outils non audité.</p></section></article>
+<p>Licences et dates : API de recherche GitHub. Code des outils non audité.</p></section></article><article id="p-mods" class="page" data-titre="Mods par objet"><h1>Mods par objet</h1><section class="bloc"><p>Données du jeu, version 1.0.1, extraites par <a href="https://github.com/repoe-fork/poe2">repoe-fork/poe2</a> (licence MIT). T1 = meilleur palier, Nb = nombre de paliers. « ilvl » = niveau d’objet minimum pour que ce palier puisse apparaître.
+Mods normaux seulement : ni essences, ni désécration, ni mods corrompus. Les fichiers du jeu ne donnent pas les probabilités de tirage.</p>
+</section><section class="bloc"><h2>Arc</h2>
+<h3>Préfixes</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Mod au T1</th>
+<th>ilvl T1</th>
+<th>ilvl T2</th>
+<th>Nb</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ajoute (1-12) à (202-234) Dégâts de Foudre</td>
+<td>81</td>
+<td>75</td>
+<td>10</td>
+</tr>
+<tr>
+<td>Ajoute (26-39) à (44-66) Dégâts Physiques</td>
+<td>75</td>
+<td>65</td>
+<td>9</td>
+</tr>
+<tr>
+<td>Ajoute (72-81) à (110-123) Dégâts de Froid</td>
+<td>81</td>
+<td>75</td>
+<td>10</td>
+</tr>
+<tr>
+<td>Ajoute (88-101) à (133-154) Dégâts de Feu</td>
+<td>81</td>
+<td>75</td>
+<td>10</td>
+</tr>
+<tr>
+<td>+(551-650) au Score de Précision</td>
+<td>82</td>
+<td>76</td>
+<td>10</td>
+</tr>
+<tr>
+<td>(170-179)% d'Augmentation des Dégâts Physiques</td>
+<td>82</td>
+<td>75</td>
+<td>8</td>
+</tr>
+<tr>
+<td>(75-79)% d'Augmentation des Dégâts Physiques + +(175-200) au Score de Précision</td>
+<td>81</td>
+<td>70</td>
+<td>8</td>
+</tr>
+<tr>
+<td>(87-100)% d'Augmentation des Dégâts Élémentaires avec les Attaques</td>
+<td>81</td>
+<td>60</td>
+<td>6</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Suffixes</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Mod au T1</th>
+<th>ilvl T1</th>
+<th>ilvl T2</th>
+<th>Nb</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Les Altérations infligeant des Dégâts que vous infligez ont (31-45)% d'Augmentation d'Amplitude</td>
+<td>70</td>
+<td>55</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Les Attaques à l'Arc ont +(175-200)% de chances Cumulatives de tirer un Projectile supplémentaire</td>
+<td>82</td>
+<td>66</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Lorsque vous gagnez une Charge de frénésie, vous avez (30-50)% de chances de gagner une Charge de frénésie supplémentaire</td>
+<td>50</td>
+<td>–</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Octroie 5 de Vie par Ennemi Touché</td>
+<td>40</td>
+<td>30</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Vous gagnez (36-45) de Mana par Ennemi Tué</td>
+<td>78</td>
+<td>67</td>
+<td>8</td>
+</tr>
+<tr>
+<td>Vous gagnez (69-84) de Vie par Ennemi Tué</td>
+<td>77</td>
+<td>66</td>
+<td>8</td>
+</tr>
+<tr>
+<td>+(23-25)% au Bonus de Dégâts Critiques</td>
+<td>73</td>
+<td>59</td>
+<td>6</td>
+</tr>
+<tr>
+<td>+4 au Niveau de toutes les Aptitudes à Projectiles</td>
+<td>81</td>
+<td>55</td>
+<td>4</td>
+</tr>
+<tr>
+<td>(17-19)% d'Augmentation de la Vitesse d'Attaque</td>
+<td>37</td>
+<td>30</td>
+<td>5</td>
+</tr>
+<tr>
+<td>(57-66)% d'Augmentation des Chances de Touche critique</td>
+<td>73</td>
+<td>59</td>
+<td>6</td>
+</tr>
+<tr>
+<td>15% d'Augmentation du Rayonnement lumineux + +(41-60) au Score de Précision</td>
+<td>30</td>
+<td>15</td>
+<td>3</td>
+</tr>
+<tr>
+<td>+(31-33) de Dextérité</td>
+<td>74</td>
+<td>66</td>
+<td>8</td>
+</tr>
+<tr>
+<td>(20-10)% de Réduction de Pénalité de Vitesse de déplacement lorsque vous utilisez des Aptitudes pendant le déplacement</td>
+<td>55</td>
+<td>–</td>
+<td>1</td>
+</tr>
+<tr>
+<td>35% de Réduction du prérequis d'Attributs</td>
+<td>60</td>
+<td>52</td>
+<td>5</td>
+</tr>
+<tr>
+<td>(9-9.9)% des Dégâts Physiques Drainent de la Vie</td>
+<td>65</td>
+<td>54</td>
+<td>4</td>
+</tr>
+<tr>
+<td>(8-8.9)% des Dégâts Physiques Drainent du Mana</td>
+<td>65</td>
+<td>54</td>
+<td>4</td>
+</tr>
+</tbody>
+</table></div>
+</section><section class="bloc"><h2>Carquois</h2>
+<h3>Préfixes</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Mod au T1</th>
+<th>ilvl T1</th>
+<th>ilvl T2</th>
+<th>Nb</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ajoute (1-3) à (48-59) Dégâts de Foudre aux Attaques</td>
+<td>65</td>
+<td>60</td>
+<td>8</td>
+</tr>
+<tr>
+<td>Ajoute (12-19) à (22-32) Dégâts Physiques aux Attaques</td>
+<td>75</td>
+<td>65</td>
+<td>9</td>
+</tr>
+<tr>
+<td>Ajoute (16-20) à (25-31) Dégâts de Froid aux Attaques</td>
+<td>65</td>
+<td>60</td>
+<td>8</td>
+</tr>
+<tr>
+<td>Ajoute (20-24) à (33-36) Dégâts de Feu aux Attaques</td>
+<td>65</td>
+<td>60</td>
+<td>8</td>
+</tr>
+<tr>
+<td>+(451-550) au Score de Précision</td>
+<td>76</td>
+<td>67</td>
+<td>9</td>
+</tr>
+<tr>
+<td>(41-45)% d'Augmentation de Dégâts avec les Aptitudes d'arc</td>
+<td>81</td>
+<td>60</td>
+<td>6</td>
+</tr>
+<tr>
+<td>(36-40)% d'Augmentation de la Vitesse des Projectiles</td>
+<td>82</td>
+<td>55</td>
+<td>5</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Suffixes</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Mod au T1</th>
+<th>ilvl T1</th>
+<th>ilvl T2</th>
+<th>Nb</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Les Attaques à l'Arc ont +(41-60)% de chances Cumulatives de tirer un Projectile supplémentaire</td>
+<td>80</td>
+<td>46</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Vos Attaques ont (35-38)% d'Augmentation des Chances de Touche critique</td>
+<td>72</td>
+<td>58</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Vous gagnez (21-27) de Mana par Ennemi Tué</td>
+<td>56</td>
+<td>45</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Vous gagnez (41-53) de Vie par Ennemi Tué</td>
+<td>55</td>
+<td>44</td>
+<td>6</td>
+</tr>
+<tr>
+<td>+(35-39)% au Bonus de Dégâts critiques pour les Dégâts d'Attaque</td>
+<td>74</td>
+<td>59</td>
+<td>6</td>
+</tr>
+<tr>
+<td>+1 au Niveau de toutes les Aptitudes à Projectiles</td>
+<td>5</td>
+<td>–</td>
+<td>1</td>
+</tr>
+<tr>
+<td>(14-16)% d'Augmentation de la Vitesse d'Attaque</td>
+<td>60</td>
+<td>37</td>
+<td>4</td>
+</tr>
+<tr>
+<td>+(31-33) de Dextérité</td>
+<td>74</td>
+<td>66</td>
+<td>8</td>
+</tr>
+<tr>
+<td>+(24-26)% de chances Cumulatives de Transpercer la cible</td>
+<td>77</td>
+<td>61</td>
+<td>5</td>
+</tr>
+</tbody>
+</table></div>
+</section><section class="bloc"><h2>Bottes (évasion)</h2>
+<h3>Préfixes</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Mod au T1</th>
+<th>ilvl T1</th>
+<th>ilvl T2</th>
+<th>Nb</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>+(147-176) au Score d'Évasion</td>
+<td>54</td>
+<td>46</td>
+<td>7</td>
+</tr>
+<tr>
+<td>35% d'Augmentation de la Vitesse de déplacement</td>
+<td>82</td>
+<td>65</td>
+<td>6</td>
+</tr>
+<tr>
+<td>(92-100)% d'Augmentation du Score d'Évasion</td>
+<td>65</td>
+<td>60</td>
+<td>7</td>
+</tr>
+<tr>
+<td>(39-42)% d'Augmentation du Score d'Évasion + +(95-136) de Seuil d'Étourdissement</td>
+<td>74</td>
+<td>63</td>
+<td>6</td>
+</tr>
+<tr>
+<td>+(105-124) de Mana maximal</td>
+<td>60</td>
+<td>54</td>
+<td>9</td>
+</tr>
+<tr>
+<td>+(140-159) de Vie maximale</td>
+<td>60</td>
+<td>54</td>
+<td>9</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Suffixes</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Mod au T1</th>
+<th>ilvl T1</th>
+<th>ilvl T2</th>
+<th>Nb</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Vous gagnez un montant de Score de Déviation équivalent à (21-23)% de votre Score d'Évasion</td>
+<td>66</td>
+<td>48</td>
+<td>5</td>
+</tr>
+<tr>
+<td>(15-18)% d'Augmentation de la Rareté des Objets cédés</td>
+<td>40</td>
+<td>24</td>
+<td>3</td>
+</tr>
+<tr>
+<td>+(31-33) de Dextérité</td>
+<td>74</td>
+<td>66</td>
+<td>8</td>
+</tr>
+<tr>
+<td>(56-60)% de Réduction de la Durée de l'Électrocution sur vous</td>
+<td>75</td>
+<td>63</td>
+<td>5</td>
+</tr>
+<tr>
+<td>(56-60)% de Réduction de la Durée de la Frigorification sur vous</td>
+<td>75</td>
+<td>63</td>
+<td>5</td>
+</tr>
+<tr>
+<td>(56-60)% de Réduction de la Durée du Gel sur vous</td>
+<td>75</td>
+<td>63</td>
+<td>5</td>
+</tr>
+<tr>
+<td>35% de Réduction du prérequis d'Attributs</td>
+<td>60</td>
+<td>52</td>
+<td>5</td>
+</tr>
+<tr>
+<td>+(305-352) de Seuil d'Étourdissement</td>
+<td>80</td>
+<td>72</td>
+<td>11</td>
+</tr>
+<tr>
+<td>(18.1-23) de Vie Régénérée par seconde</td>
+<td>58</td>
+<td>47</td>
+<td>8</td>
+</tr>
+<tr>
+<td>+(24-27)% à la Résistance au chaos</td>
+<td>81</td>
+<td>68</td>
+<td>6</td>
+</tr>
+<tr>
+<td>+(41-45)% à la Résistance au feu</td>
+<td>82</td>
+<td>71</td>
+<td>8</td>
+</tr>
+<tr>
+<td>+(41-45)% à la Résistance au froid</td>
+<td>82</td>
+<td>71</td>
+<td>8</td>
+</tr>
+<tr>
+<td>+(41-45)% à la Résistance à la foudre</td>
+<td>82</td>
+<td>71</td>
+<td>8</td>
+</tr>
+</tbody>
+</table></div>
+</section><section class="bloc"><h2>Gants (évasion)</h2>
+<h3>Préfixes</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Mod au T1</th>
+<th>ilvl T1</th>
+<th>ilvl T2</th>
+<th>Nb</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ajoute (1-4) à (60-71) Dégâts de Foudre aux Attaques</td>
+<td>75</td>
+<td>65</td>
+<td>9</td>
+</tr>
+<tr>
+<td>Ajoute (12-19) à (22-32) Dégâts Physiques aux Attaques</td>
+<td>75</td>
+<td>65</td>
+<td>9</td>
+</tr>
+<tr>
+<td>Ajoute (21-24) à (32-37) Dégâts de Froid aux Attaques</td>
+<td>75</td>
+<td>65</td>
+<td>9</td>
+</tr>
+<tr>
+<td>Ajoute (25-29) à (37-45) Dégâts de Feu aux Attaques</td>
+<td>75</td>
+<td>65</td>
+<td>9</td>
+</tr>
+<tr>
+<td>+(147-176) au Score d'Évasion</td>
+<td>54</td>
+<td>46</td>
+<td>7</td>
+</tr>
+<tr>
+<td>+(451-550) au Score de Précision</td>
+<td>76</td>
+<td>67</td>
+<td>9</td>
+</tr>
+<tr>
+<td>(92-100)% d'Augmentation du Score d'Évasion</td>
+<td>65</td>
+<td>60</td>
+<td>7</td>
+</tr>
+<tr>
+<td>(39-42)% d'Augmentation du Score d'Évasion + +(42-49) de Vie maximale</td>
+<td>78</td>
+<td>60</td>
+<td>6</td>
+</tr>
+<tr>
+<td>+(105-124) de Mana maximal</td>
+<td>60</td>
+<td>54</td>
+<td>9</td>
+</tr>
+<tr>
+<td>+(140-159) de Vie maximale</td>
+<td>60</td>
+<td>54</td>
+<td>9</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Suffixes</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Mod au T1</th>
+<th>ilvl T1</th>
+<th>ilvl T2</th>
+<th>Nb</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Draine (8-8.9)% des Dégâts Physiques d'Attaque sous forme de Mana</td>
+<td>65</td>
+<td>54</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Draine (9-9.9)% des Dégâts Physiques d'Attaque sous forme de Vie</td>
+<td>65</td>
+<td>54</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Vous gagnez (36-45) de Mana par Ennemi Tué</td>
+<td>78</td>
+<td>67</td>
+<td>8</td>
+</tr>
+<tr>
+<td>Vous gagnez (69-84) de Vie par Ennemi Tué</td>
+<td>77</td>
+<td>66</td>
+<td>8</td>
+</tr>
+<tr>
+<td>Vous gagnez 5 de Vie par Ennemi Touché avec des Attaques</td>
+<td>40</td>
+<td>30</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Vous gagnez un montant de Score de Déviation équivalent à (21-23)% de votre Score d'Évasion</td>
+<td>66</td>
+<td>48</td>
+<td>5</td>
+</tr>
+<tr>
+<td>+2 au Niveau de toutes les Aptitudes de Mêlée</td>
+<td>41</td>
+<td>5</td>
+<td>2</td>
+</tr>
+<tr>
+<td>(15-18)% d'Augmentation de la Rareté des Objets cédés</td>
+<td>40</td>
+<td>24</td>
+<td>3</td>
+</tr>
+<tr>
+<td>(14-16)% d'Augmentation de la Vitesse d'Attaque</td>
+<td>60</td>
+<td>37</td>
+<td>4</td>
+</tr>
+<tr>
+<td>(30-34)% d'Augmentation des Chances de Touche critique</td>
+<td>58</td>
+<td>44</td>
+<td>5</td>
+</tr>
+<tr>
+<td>+(34-36) de Dextérité</td>
+<td>81</td>
+<td>74</td>
+<td>9</td>
+</tr>
+<tr>
+<td>35% de Réduction du prérequis d'Attributs</td>
+<td>60</td>
+<td>52</td>
+<td>5</td>
+</tr>
+<tr>
+<td>+(24-27)% à la Résistance au chaos</td>
+<td>81</td>
+<td>68</td>
+<td>6</td>
+</tr>
+<tr>
+<td>+(41-45)% à la Résistance au feu</td>
+<td>82</td>
+<td>71</td>
+<td>8</td>
+</tr>
+<tr>
+<td>+(41-45)% à la Résistance au froid</td>
+<td>82</td>
+<td>71</td>
+<td>8</td>
+</tr>
+<tr>
+<td>+(41-45)% à la Résistance à la foudre</td>
+<td>82</td>
+<td>71</td>
+<td>8</td>
+</tr>
+</tbody>
+</table></div>
+</section><section class="bloc"><h2>Casque (évasion)</h2>
+<h3>Préfixes</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Mod au T1</th>
+<th>ilvl T1</th>
+<th>ilvl T2</th>
+<th>Nb</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>+(177-207) au Score d'Évasion</td>
+<td>60</td>
+<td>54</td>
+<td>8</td>
+</tr>
+<tr>
+<td>+(451-550) au Score de Précision</td>
+<td>76</td>
+<td>67</td>
+<td>9</td>
+</tr>
+<tr>
+<td>(16-19)% d'Augmentation de la Rareté des Objets cédés</td>
+<td>47</td>
+<td>29</td>
+<td>3</td>
+</tr>
+<tr>
+<td>(92-100)% d'Augmentation du Score d'Évasion</td>
+<td>65</td>
+<td>60</td>
+<td>7</td>
+</tr>
+<tr>
+<td>(39-42)% d'Augmentation du Score d'Évasion + +(33-39) de Mana maximal</td>
+<td>78</td>
+<td>60</td>
+<td>6</td>
+</tr>
+<tr>
+<td>(39-42)% d'Augmentation du Score d'Évasion + +(42-49) de Vie maximale</td>
+<td>78</td>
+<td>60</td>
+<td>6</td>
+</tr>
+<tr>
+<td>+(125-149) de Mana maximal</td>
+<td>65</td>
+<td>60</td>
+<td>10</td>
+</tr>
+<tr>
+<td>+(160-179) de Vie maximale</td>
+<td>65</td>
+<td>60</td>
+<td>10</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Suffixes</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Mod au T1</th>
+<th>ilvl T1</th>
+<th>ilvl T2</th>
+<th>Nb</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Vous gagnez un montant de Score de Déviation équivalent à (21-23)% de votre Score d'Évasion</td>
+<td>66</td>
+<td>48</td>
+<td>5</td>
+</tr>
+<tr>
+<td>+2 au Niveau de toutes les Aptitudes de Créatures</td>
+<td>41</td>
+<td>5</td>
+<td>2</td>
+</tr>
+<tr>
+<td>(15-18)% d'Augmentation de la Rareté des Objets cédés</td>
+<td>40</td>
+<td>24</td>
+<td>3</td>
+</tr>
+<tr>
+<td>(30-34)% d'Augmentation des Chances de Touche critique</td>
+<td>58</td>
+<td>44</td>
+<td>5</td>
+</tr>
+<tr>
+<td>15% d'Augmentation du Rayonnement lumineux + +(41-60) au Score de Précision</td>
+<td>30</td>
+<td>15</td>
+<td>3</td>
+</tr>
+<tr>
+<td>+(34-36) d'Intelligence</td>
+<td>81</td>
+<td>74</td>
+<td>9</td>
+</tr>
+<tr>
+<td>+(31-33) de Dextérité</td>
+<td>74</td>
+<td>66</td>
+<td>8</td>
+</tr>
+<tr>
+<td>35% de Réduction du prérequis d'Attributs</td>
+<td>60</td>
+<td>52</td>
+<td>5</td>
+</tr>
+<tr>
+<td>(18.1-23) de Vie Régénérée par seconde</td>
+<td>58</td>
+<td>47</td>
+<td>8</td>
+</tr>
+<tr>
+<td>+(24-27)% à la Résistance au chaos</td>
+<td>81</td>
+<td>68</td>
+<td>6</td>
+</tr>
+<tr>
+<td>+(41-45)% à la Résistance au feu</td>
+<td>82</td>
+<td>71</td>
+<td>8</td>
+</tr>
+<tr>
+<td>+(41-45)% à la Résistance au froid</td>
+<td>82</td>
+<td>71</td>
+<td>8</td>
+</tr>
+<tr>
+<td>+(41-45)% à la Résistance à la foudre</td>
+<td>82</td>
+<td>71</td>
+<td>8</td>
+</tr>
+</tbody>
+</table></div>
+</section><section class="bloc"><h2>Plastron (évasion)</h2>
+<h3>Préfixes</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Mod au T1</th>
+<th>ilvl T1</th>
+<th>ilvl T2</th>
+<th>Nb</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Les Épines ont (101-151) à (152-220) Dégâts Physiques</td>
+<td>74</td>
+<td>63</td>
+<td>7</td>
+</tr>
+<tr>
+<td>+(262-300) au Score d'Évasion</td>
+<td>79</td>
+<td>75</td>
+<td>11</td>
+</tr>
+<tr>
+<td>(101-110)% d'Augmentation du Score d'Évasion</td>
+<td>75</td>
+<td>65</td>
+<td>8</td>
+</tr>
+<tr>
+<td>(39-42)% d'Augmentation du Score d'Évasion + +(42-49) de Vie maximale</td>
+<td>78</td>
+<td>60</td>
+<td>6</td>
+</tr>
+<tr>
+<td>(39-42)% d'Augmentation du Score d'Évasion + +(71-90) au Score d'Évasion</td>
+<td>78</td>
+<td>60</td>
+<td>6</td>
+</tr>
+<tr>
+<td>+(57-61) d'Esprit</td>
+<td>78</td>
+<td>65</td>
+<td>8</td>
+</tr>
+<tr>
+<td>+(225-250) de Vie maximale</td>
+<td>80</td>
+<td>75</td>
+<td>13</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Suffixes</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Mod au T1</th>
+<th>ilvl T1</th>
+<th>ilvl T2</th>
+<th>Nb</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Réduit la durée des saignements vous affectant de (60-56) %.</td>
+<td>76</td>
+<td>64</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Vous gagnez un montant de Score de Déviation équivalent à (24-26)% de votre Score d'Évasion</td>
+<td>81</td>
+<td>66</td>
+<td>6</td>
+</tr>
+<tr>
+<td>+(31-33) de Dextérité</td>
+<td>74</td>
+<td>66</td>
+<td>8</td>
+</tr>
+<tr>
+<td>(56-60)% de Réduction de la Durée de l'Embrasement sur vous</td>
+<td>76</td>
+<td>64</td>
+<td>5</td>
+</tr>
+<tr>
+<td>(60-56)% de Réduction de la Durée du Poison vous affectant</td>
+<td>76</td>
+<td>64</td>
+<td>5</td>
+</tr>
+<tr>
+<td>35% de Réduction du prérequis d'Attributs</td>
+<td>60</td>
+<td>52</td>
+<td>5</td>
+</tr>
+<tr>
+<td>+(254-304) de Seuil d'Étourdissement</td>
+<td>72</td>
+<td>63</td>
+<td>10</td>
+</tr>
+<tr>
+<td>(33.1-36) de Vie Régénérée par seconde</td>
+<td>81</td>
+<td>75</td>
+<td>11</td>
+</tr>
+<tr>
+<td>+(24-27)% à la Résistance au chaos</td>
+<td>81</td>
+<td>68</td>
+<td>6</td>
+</tr>
+<tr>
+<td>+(41-45)% à la Résistance au feu</td>
+<td>82</td>
+<td>71</td>
+<td>8</td>
+</tr>
+<tr>
+<td>+(41-45)% à la Résistance au froid</td>
+<td>82</td>
+<td>71</td>
+<td>8</td>
+</tr>
+<tr>
+<td>+(41-45)% à la Résistance à la foudre</td>
+<td>82</td>
+<td>71</td>
+<td>8</td>
+</tr>
+</tbody>
+</table></div>
+</section><section class="bloc"><h2>Amulette</h2>
+<h3>Préfixes</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Mod au T1</th>
+<th>ilvl T1</th>
+<th>ilvl T2</th>
+<th>Nb</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>+(347-450) au Score de Précision</td>
+<td>67</td>
+<td>58</td>
+<td>8</td>
+</tr>
+<tr>
+<td>(45-50)% d'Augmentation de l'Armure</td>
+<td>75</td>
+<td>65</td>
+<td>7</td>
+</tr>
+<tr>
+<td>(16-19)% d'Augmentation de la Rareté des Objets cédés</td>
+<td>47</td>
+<td>29</td>
+<td>3</td>
+</tr>
+<tr>
+<td>(7-8)% d'Augmentation de la Vie maximale</td>
+<td>75</td>
+<td>60</td>
+<td>3</td>
+</tr>
+<tr>
+<td>(42-48)% d'Augmentation des Dégâts des Sorts</td>
+<td>75</td>
+<td>60</td>
+<td>6</td>
+</tr>
+<tr>
+<td>(45-50)% d'Augmentation du Bouclier d'énergie maximal</td>
+<td>75</td>
+<td>65</td>
+<td>7</td>
+</tr>
+<tr>
+<td>(7-8)% d'Augmentation du Mana maximal</td>
+<td>75</td>
+<td>60</td>
+<td>3</td>
+</tr>
+<tr>
+<td>(45-50)% d'Augmentation du Score d'Évasion</td>
+<td>77</td>
+<td>70</td>
+<td>7</td>
+</tr>
+<tr>
+<td>+(47-50) d'Esprit</td>
+<td>54</td>
+<td>46</td>
+<td>5</td>
+</tr>
+<tr>
+<td>+(80-89) de Bouclier d'énergie maximal</td>
+<td>80</td>
+<td>70</td>
+<td>10</td>
+</tr>
+<tr>
+<td>+(180-189) de Mana maximal</td>
+<td>82</td>
+<td>75</td>
+<td>13</td>
+</tr>
+<tr>
+<td>+(140-159) de Vie maximale</td>
+<td>60</td>
+<td>54</td>
+<td>9</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Suffixes</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Mod au T1</th>
+<th>ilvl T1</th>
+<th>ilvl T2</th>
+<th>Nb</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>+3 au Niveau de toutes les Aptitudes de Créatures</td>
+<td>75</td>
+<td>41</td>
+<td>3</td>
+</tr>
+<tr>
+<td>+3 au Niveau de toutes les Aptitudes de Mêlée</td>
+<td>75</td>
+<td>41</td>
+<td>3</td>
+</tr>
+<tr>
+<td>+3 au Niveau de toutes les Aptitudes de Sort</td>
+<td>75</td>
+<td>41</td>
+<td>3</td>
+</tr>
+<tr>
+<td>+3 au Niveau de toutes les Aptitudes à Projectiles</td>
+<td>75</td>
+<td>41</td>
+<td>3</td>
+</tr>
+<tr>
+<td>+3 au Niveau de toutes les Gemmes d'Aptitude de Piège</td>
+<td>75</td>
+<td>41</td>
+<td>3</td>
+</tr>
+<tr>
+<td>(60-69)% d'Augmentation de Taux de Régénération de Mana</td>
+<td>79</td>
+<td>55</td>
+<td>6</td>
+</tr>
+<tr>
+<td>(15-18)% d'Augmentation de la Rareté des Objets cédés</td>
+<td>40</td>
+<td>24</td>
+<td>3</td>
+</tr>
+<tr>
+<td>(21-24)% d'Augmentation de la Vitesse d'incantation</td>
+<td>66</td>
+<td>60</td>
+<td>6</td>
+</tr>
+<tr>
+<td>(35-40)% d'Augmentation des Chances de Touche critique</td>
+<td>72</td>
+<td>58</td>
+<td>6</td>
+</tr>
+<tr>
+<td>(35-39)% d'Augmentation du Bonus de Dégâts Critiques</td>
+<td>74</td>
+<td>59</td>
+<td>6</td>
+</tr>
+<tr>
+<td>+(31-33) d'Intelligence</td>
+<td>74</td>
+<td>66</td>
+<td>8</td>
+</tr>
+<tr>
+<td>+(31-33) de Dextérité</td>
+<td>74</td>
+<td>66</td>
+<td>8</td>
+</tr>
+<tr>
+<td>+(31-33) de Force</td>
+<td>74</td>
+<td>66</td>
+<td>8</td>
+</tr>
+<tr>
+<td>(29.1-33) de Vie Régénérée par seconde</td>
+<td>75</td>
+<td>68</td>
+<td>10</td>
+</tr>
+<tr>
+<td>(22-24)% des Dégâts subis sont Recouvrés sous forme de Mana</td>
+<td>80</td>
+<td>69</td>
+<td>5</td>
+</tr>
+<tr>
+<td>(22-24)% des Dégâts subis sont Recouvrés sous forme de Vie</td>
+<td>79</td>
+<td>68</td>
+<td>5</td>
+</tr>
+<tr>
+<td>+(24-27)% à la Résistance au chaos</td>
+<td>81</td>
+<td>68</td>
+<td>6</td>
+</tr>
+<tr>
+<td>+(41-45)% à la Résistance au feu</td>
+<td>82</td>
+<td>71</td>
+<td>8</td>
+</tr>
+<tr>
+<td>+(41-45)% à la Résistance au froid</td>
+<td>82</td>
+<td>71</td>
+<td>8</td>
+</tr>
+<tr>
+<td>+(41-45)% à la Résistance à la foudre</td>
+<td>82</td>
+<td>71</td>
+<td>8</td>
+</tr>
+<tr>
+<td>+(23-24) à tous les Attributs</td>
+<td>82</td>
+<td>75</td>
+<td>9</td>
+</tr>
+<tr>
+<td>+(17-18)% à toutes les Résistances Élémentaires</td>
+<td>80</td>
+<td>68</td>
+<td>6</td>
+</tr>
+</tbody>
+</table></div>
+</section><section class="bloc"><h2>Anneau</h2>
+<h3>Préfixes</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Mod au T1</th>
+<th>ilvl T1</th>
+<th>ilvl T2</th>
+<th>Nb</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ajoute (1-4) à (60-71) Dégâts de Foudre aux Attaques</td>
+<td>75</td>
+<td>65</td>
+<td>9</td>
+</tr>
+<tr>
+<td>Ajoute (12-19) à (22-32) Dégâts Physiques aux Attaques</td>
+<td>75</td>
+<td>65</td>
+<td>9</td>
+</tr>
+<tr>
+<td>Ajoute (21-24) à (32-37) Dégâts de Froid aux Attaques</td>
+<td>75</td>
+<td>65</td>
+<td>9</td>
+</tr>
+<tr>
+<td>Ajoute (25-29) à (37-45) Dégâts de Feu aux Attaques</td>
+<td>75</td>
+<td>65</td>
+<td>9</td>
+</tr>
+<tr>
+<td>+(203-233) au Score d'Évasion</td>
+<td>70</td>
+<td>65</td>
+<td>9</td>
+</tr>
+<tr>
+<td>+(347-450) au Score de Précision</td>
+<td>67</td>
+<td>58</td>
+<td>8</td>
+</tr>
+<tr>
+<td>(16-19)% d'Augmentation de la Rareté des Objets cédés</td>
+<td>47</td>
+<td>29</td>
+<td>3</td>
+</tr>
+<tr>
+<td>(35-40)% d'Augmentation des Dégâts de Chaos</td>
+<td>75</td>
+<td>65</td>
+<td>6</td>
+</tr>
+<tr>
+<td>(35-40)% d'Augmentation des Dégâts de Feu</td>
+<td>75</td>
+<td>65</td>
+<td>6</td>
+</tr>
+<tr>
+<td>(35-40)% d'Augmentation des Dégâts de Foudre</td>
+<td>75</td>
+<td>65</td>
+<td>6</td>
+</tr>
+<tr>
+<td>(35-40)% d'Augmentation des Dégâts de Froid</td>
+<td>75</td>
+<td>65</td>
+<td>6</td>
+</tr>
+<tr>
+<td>+(165-179) de Mana maximal</td>
+<td>75</td>
+<td>70</td>
+<td>12</td>
+</tr>
+<tr>
+<td>+(120-139) de Vie maximale</td>
+<td>54</td>
+<td>46</td>
+<td>8</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Suffixes</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Mod au T1</th>
+<th>ilvl T1</th>
+<th>ilvl T2</th>
+<th>Nb</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Draine (6-6.9)% des Dégâts Physiques d'Attaque sous forme de Mana</td>
+<td>38</td>
+<td>21</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Draine (7-7.9)% des Dégâts Physiques d'Attaque sous forme de Vie</td>
+<td>38</td>
+<td>21</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Vous gagnez (21-27) de Mana par Ennemi Tué</td>
+<td>56</td>
+<td>45</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Vous gagnez (41-53) de Vie par Ennemi Tué</td>
+<td>55</td>
+<td>44</td>
+<td>6</td>
+</tr>
+<tr>
+<td>(60-69)% d'Augmentation de Taux de Régénération de Mana</td>
+<td>79</td>
+<td>55</td>
+<td>6</td>
+</tr>
+<tr>
+<td>(15-18)% d'Augmentation de la Rareté des Objets cédés</td>
+<td>40</td>
+<td>24</td>
+<td>3</td>
+</tr>
+<tr>
+<td>(19-20)% d'Augmentation de la Vitesse d'incantation</td>
+<td>60</td>
+<td>51</td>
+<td>5</td>
+</tr>
+<tr>
+<td>15% d'Augmentation du Rayonnement lumineux + (18-22)% d'Augmentation de Taux de Régénération de Mana</td>
+<td>30</td>
+<td>15</td>
+<td>3</td>
+</tr>
+<tr>
+<td>+(31-33) d'Intelligence</td>
+<td>74</td>
+<td>66</td>
+<td>8</td>
+</tr>
+<tr>
+<td>+(31-33) de Dextérité</td>
+<td>74</td>
+<td>66</td>
+<td>8</td>
+</tr>
+<tr>
+<td>+(31-33) de Force</td>
+<td>74</td>
+<td>66</td>
+<td>8</td>
+</tr>
+<tr>
+<td>(13.1-18) de Vie Régénérée par seconde</td>
+<td>47</td>
+<td>35</td>
+<td>7</td>
+</tr>
+<tr>
+<td>+(24-27)% à la Résistance au chaos</td>
+<td>81</td>
+<td>68</td>
+<td>6</td>
+</tr>
+<tr>
+<td>+(41-45)% à la Résistance au feu</td>
+<td>82</td>
+<td>71</td>
+<td>8</td>
+</tr>
+<tr>
+<td>+(41-45)% à la Résistance au froid</td>
+<td>82</td>
+<td>71</td>
+<td>8</td>
+</tr>
+<tr>
+<td>+(41-45)% à la Résistance à la foudre</td>
+<td>82</td>
+<td>71</td>
+<td>8</td>
+</tr>
+<tr>
+<td>+(11-13) à tous les Attributs</td>
+<td>33</td>
+<td>22</td>
+<td>4</td>
+</tr>
+<tr>
+<td>+(15-16)% à toutes les Résistances Élémentaires</td>
+<td>68</td>
+<td>54</td>
+<td>5</td>
+</tr>
+</tbody>
+</table></div>
+</section><section class="bloc"><h2>Ceinture</h2>
+<h3>Préfixes</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Mod au T1</th>
+<th>ilvl T1</th>
+<th>ilvl T2</th>
+<th>Nb</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Les Flacons gagnent (0.57-0.62) Charges par seconde</td>
+<td>75</td>
+<td>55</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Les Épines ont (101-151) à (152-220) Dégâts Physiques</td>
+<td>74</td>
+<td>63</td>
+<td>7</td>
+</tr>
+<tr>
+<td>(35-40)% d'Augmentation de Taux de Récupération de Mana des Flacons</td>
+<td>63</td>
+<td>54</td>
+<td>6</td>
+</tr>
+<tr>
+<td>(35-40)% d'Augmentation de Taux de Récupération de Vie des Flacons</td>
+<td>75</td>
+<td>60</td>
+<td>6</td>
+</tr>
+<tr>
+<td>(28-33)% d'Augmentation de la Durée de l'Effet des Charmes</td>
+<td>75</td>
+<td>60</td>
+<td>5</td>
+</tr>
+<tr>
+<td>+(105-124) de Mana maximal</td>
+<td>60</td>
+<td>54</td>
+<td>9</td>
+</tr>
+<tr>
+<td>+(160-179) de Vie maximale</td>
+<td>65</td>
+<td>60</td>
+<td>10</td>
+</tr>
+<tr>
+<td>+(312-351) à l'Armure</td>
+<td>80</td>
+<td>70</td>
+<td>10</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Suffixes</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Mod au T1</th>
+<th>ilvl T1</th>
+<th>ilvl T2</th>
+<th>Nb</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>(35-40)% d'Augmentation des Charges de Charme gagnées</td>
+<td>81</td>
+<td>70</td>
+<td>6</td>
+</tr>
+<tr>
+<td>(35-40)% d'Augmentation des Charges de Flacon gagnées</td>
+<td>81</td>
+<td>70</td>
+<td>6</td>
+</tr>
+<tr>
+<td>+(34-36) de Force</td>
+<td>81</td>
+<td>74</td>
+<td>9</td>
+</tr>
+<tr>
+<td>(25-23)% de Réduction des Charges de Charme utilisées</td>
+<td>81</td>
+<td>72</td>
+<td>6</td>
+</tr>
+<tr>
+<td>(25-23)% de Réduction du nombre de Charges de Flacon utilisées</td>
+<td>81</td>
+<td>72</td>
+<td>6</td>
+</tr>
+<tr>
+<td>+(254-304) de Seuil d'Étourdissement</td>
+<td>72</td>
+<td>63</td>
+<td>10</td>
+</tr>
+<tr>
+<td>(23.1-29) de Vie Régénérée par seconde</td>
+<td>68</td>
+<td>58</td>
+<td>9</td>
+</tr>
+<tr>
+<td>+(24-27)% à la Résistance au chaos</td>
+<td>81</td>
+<td>68</td>
+<td>6</td>
+</tr>
+<tr>
+<td>+(41-45)% à la Résistance au feu</td>
+<td>82</td>
+<td>71</td>
+<td>8</td>
+</tr>
+<tr>
+<td>+(41-45)% à la Résistance au froid</td>
+<td>82</td>
+<td>71</td>
+<td>8</td>
+</tr>
+<tr>
+<td>+(41-45)% à la Résistance à la foudre</td>
+<td>82</td>
+<td>71</td>
+<td>8</td>
+</tr>
+</tbody>
+</table></div></section></article>
 <footer><p>Notes personnelles rédigées à partir de guides tiers et des notes officielles, sans test en jeu. Site non affilié à Grinding Gear Games.</p></footer>
 </main>
 <script>

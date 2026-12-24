@@ -64,7 +64,7 @@ button.arbre,.vue button{font:inherit;padding:6px 12px;border:1px solid var(--or
 <body>
 <header><div class="barre">
 <input id="q" type="search" placeholder="Chercher : omen, shock, Expedition…" aria-label="Chercher dans toutes les pages">
-<nav><a href="#accueil">Accueil</a><a href="#mecaniques">Mécaniques</a><a href="#farming">Farming</a><a href="#crafting">Crafting</a><a href="#meta">Méta</a><a href="#outils">Outils</a><a href="#leveling">Leveling</a><a href="#mods">Mods</a></nav>
+<nav><a href="#accueil">Accueil</a><a href="#mecaniques">Mécaniques</a><a href="#farming">Farming</a><a href="#crafting">Crafting</a><a href="#meta">Méta</a><a href="#outils">Outils</a><a href="#leveling">Leveling</a><a href="#mods">Mods</a><a href="#temple">Temple</a></nav>
 </div></header>
 <main>
 <p id="rien" hidden>Aucun résultat. Essaie un mot plus court ou le terme anglais du jeu.</p>
@@ -85,6 +85,7 @@ button.arbre,.vue button{font:inherit;padding:6px 12px;border:1px solid var(--or
   <li><a href="#crafting"><b>Crafting</b><span>Orbes, essences, omens, méthodes par budget</span></a></li>
   <li><a href="#mods"><b>Mods par objet</b><span>Paliers T1 et ilvl requis, arc, carquois, armures, bijoux</span></a></li>
   <li><a href="#meta"><b>Méta et prix</b><span>Ascendances et compétences les plus jouées</span></a></li>
+  <li><a href="#temple"><b>Temple solver</b><span>Où poser tes rooms dans le Temple d'Atziri</span></a></li>
   <li><a href="#outils"><b>Outils</b><span>Calcul de build, filtre de loot, règles GGG</span></a></li>
 </ul>
 <p class="legende"><span class="tag off">officiel</span> notes GGG · <span class="tag guide">guide</span> guide tiers, à revérifier · <span class="tag doubt">incertain</span> non confirmé</p>
@@ -3091,7 +3092,25 @@ Mods normaux seulement : ni essences, ni désécration, ni mods corrompus. Les f
 <td>8</td>
 </tr>
 </tbody>
-</table></div></section></article>
+</table></div></section></article><article id="p-temple" class="page" data-titre="Temple solver"><h1>Temple solver</h1><section class="bloc"><p>Relevé le 24/12/2026, PoE2 1.0.1.</p>
+</section><section class="bloc"><h2>Ouvrir l'outil</h2>
+<p><strong><a href="temple/index.html">Ouvrir le Temple Solver</a></strong></p>
+<p>Il te dit où poser chaque carte dans le Temple d'Atziri, quels medallions utiliser et comment tes bonus changent. L'interface est en anglais. L'outil est de <a href="https://github.com/HonorCodes/a-temple-solver">HonorCodes</a> (licence MPL 2.0), repris tel quel. Ton temple est sauvegardé dans ce navigateur seulement.</p>
+</section><section class="bloc"><h2>Utilisation</h2>
+<ol>
+<li>Choisis une stratégie : <strong>Full Temple</strong> (longue chaîne, on laisse l'Architect en vie), <strong>Smithies</strong> (farm de Vaal Infusers à revendre) ou <strong>Atziri Rush</strong> (aller vite jusqu'à Atziri).</li>
+<li>Recopie ta Temple Console en partant de E9, ou colle une capture d'écran (Ctrl+V). La capture reste sur ton appareil.</li>
+<li>Clique <strong>Lock layout</strong>.</li>
+<li>Saisis ta main (rooms et medallions), puis <strong>Solve turn</strong>.</li>
+<li>Pose les cartes en jeu dans l'ordre des numéros, puis clique <strong>Done in game</strong>.</li>
+<li>Après la run, coche les rooms perdues.</li>
+</ol>
+<p><strong>Snake</strong> est activé par défaut en Full Temple. Il demande les 36 points de Temple Atlas ; sinon, coupe-le dans <strong>Menu → Settings</strong>.</p>
+</section><section class="bloc"><h2>À savoir</h2>
+<ul>
+<li>Les rooms perdues et la position de l'Architect ne sont pas prévisibles : vérifie toujours ton temple après chaque run.</li>
+<li>1.0.1 : avec <strong>Secrets of the Ancients</strong>, chaque Terraforming Research Room obtenue en battant l'Architect permet de poser une Restricted Room de plus. Nous n'avons pas vérifié que l'outil en tient compte.</li>
+</ul></section></article>
 <footer><p>Notes personnelles rédigées à partir de guides tiers et des notes officielles, sans test en jeu. Site non affilié à Grinding Gear Games.</p></footer>
 </main>
 <script>

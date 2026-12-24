@@ -4,12 +4,16 @@ Vérifié le 23/12/2026. 1.0 sortie le 11/12/2026, dernier patch vu : 1.0.0c + h
 Sources : guides tiers + notes de patch (pas de vérification en jeu). « (à confirmer) » = source unique ou contradictoire.
 Re-vérifier patch et prix avant tout craft cher.
 
+Ajouts du 24/12 (patch 1.0.1), tirés de projets GitHub de craft (liste en fin de page). Les paliers par objet sont dans l’onglet [Mods](#mods).
+
 ## 1. Règles de base
 - Normal : 0 mod explicite. Magique : 1 préfixe + 1 suffixe. Rare : 3 + 3.
 - L'ilvl de la base limite les paliers disponibles. Meilleurs paliers : souvent ilvl 82.
 - Un même groupe de mod n'apparaît qu'une fois. Un côté plein force le mod suivant de l'autre côté.
 - Item corrompu : presque plus rien n'est possible.
 - Forgemaster's Bench (ex Reforging Bench) : le résultat prend l'ilvl le plus bas des entrées.
+
+- Patch 1.0.1 : valeurs de dégâts élémentaires et chaos des anneaux et de dégâts des sorts des amulettes relevées. Un objet existant ne les prend qu’avec un Divine.
 
 ## 2. Monnaies
 | Orbe | Effet |
@@ -38,6 +42,9 @@ Ils retirent les bas paliers, sans garantir le T1. Attention : un plancher élev
 - Perfect : sur **rare**, retire 1 mod au hasard et ajoute le mod garanti.
 - Corrompues (Hysteria, Delirium, Horror, Insanity, Abyss, Breach) : même principe, sur rare, mods spéciaux.
 - Le mod garanti dépend du type d'item. 19 familles : Body (vie), Mind (mana), Enhancement (défenses), Flames/Ice/Electricity/Abrasion (dégâts plats), Haste (vitesse d'attaque), Alacrity (incantation), Sorcery (sorts), Battle (précision ; Perfect : +niveaux d'attaque), Seeking (crit), Command (sceptre), Insulation/Thawing/Grounding (résistances), Ruin (chaos), Infinite (attributs), Opulence (rareté).
+- Un seul mod « artisanal » par objet : Essence, Perfect Essence et Alloy comptent ensemble. La rune Astrid’s Creativity en permet un second. (source : guide de POE2_HTC)
+- Alloy : agit comme une Perfect Essence (sur rare, mod garanti).
+- Si le côté visé est plein, la Perfect Essence ou l’Alloy retire un mod de ce côté.
 - Valeurs par palier : à lire sur poe2db ou en jeu (listes trouvées datant de l'accès anticipé).
 
 ## 4. Omens (consommés par la prochaine action correspondante)
@@ -52,12 +59,13 @@ Sinistral = préfixe, Dextral = suffixe.
 | Chance | Chance (pas de destruction), Ancients (unique de même classe) |
 | Désécration | Sinistral/Dextral Necromancy, Abyssal Echoes (relance les choix 1 fois), Sovereign=Ulaman / Liege=Amanamu / Blackblooded=Kurgal (armes, bijoux), Putrefaction (jusqu'à 6 mods cachés + corruption) |
 
+Deux omens opposés (Sinistral et Dextral) ne peuvent pas être actifs en même temps.
+
 Sources : Ritual (tribut) ; omens d'Abyss sur rares d'Abyss, zone 65+.
 
 **Plus obtenables malgré ce que disent plusieurs guides « 1.0 » :**
 - Corruption et Recombination (+ le Recombinator) : retirés en 0.5.0 (confirmé par les notes 0.5.0).
-- Greater Annulment, Sinistral/Dextral Alchemy et Coronation : retirés en 0.3 (à confirmer).
-- Homogenising Exaltation/Coronation : drop désactivé en 0.4 (à confirmer).
+- Greater Annulment, Sinistral/Dextral Alchemy et Coronation, Homogenising Exaltation/Coronation : plus obtenables depuis la 0.3 ou la 0.4 (LazyPoe2 les retire aussi de ses crafts).
 - Chaotic Rarity/Quantity/Monsters/Effectiveness : plus de drop en 1.0.
 Des copies anciennes peuvent encore circuler en Standard ; vérifier avant de compter dessus.
 
@@ -65,7 +73,7 @@ Des copies anciennes peuvent encore circuler en Standard ; vérifier avant de co
 - Os : Jawbone (arme, carquois), Collarbone (amulette, anneau, ceinture), Rib (armure), Cranium (joyau).
 - Gnawed : item ilvl ≤ 64. Preserved : sans limite. Ancient : mods de niveau 40+.
 - Ajoute 1 mod caché sur un rare ; au Well of Souls, on choisit 1 parmi 3.
-- 1 seul mod désécré par item (règle 0.5, à confirmer en 1.0). Sur un item à 6 mods, un mod est retiré d'abord.
+- 1 seul mod désécré par item. Sur un item à 6 mods, un mod est retiré d'abord.
 - Raté ? Omen of Light + Annulment, puis recommencer.
 
 ## 6. Nouveautés 1.0 : Forgemarks (ligue)
@@ -78,7 +86,9 @@ Des copies anciennes peuvent encore circuler en Standard ; vérifier avant de co
 - L'Upgrade monte le palier d'un mod sans le changer.
 - Bloodvials (boss Sanguar, niveau 75+) : Bloodmark à la place d'un suffixe choisi, max 1 par item.
 - Sources : trésors de châteaux, fortifications en fin de mission, boss Sanguar.
-- Un item déjà fracturé ne peut plus être Forgemarké (à confirmer). Donc Forgemarker tôt, sur des mods qu'on aurait retirés.
+- Un Forgemark de base ne marche que jusqu’à l’ilvl 64. Greater : mods de niveau 35+, Perfect : 50+, sans limite d’ilvl.
+- Un mod désécré ne peut pas être marqué (à confirmer).
+- Un item déjà fracturé ne peut plus être Forgemarké (selon poe2db). Donc Forgemarker tôt, sur des mods qu'on aurait retirés.
 
 ## 7. Sockets, qualité, catalysts, corruption
 - Augments (runes, soul cores, idols) : 2 sockets sur plastron et arme 2M, 1 ailleurs. Remplaçables mais non récupérables (sauf Orb of Extraction, qui détruit l'item). Certains sont liés au socket.
@@ -154,6 +164,18 @@ Niveaux de gemmes abaissés et passés en préfixes : staff +4 (tous) / +5 (un t
 ### À vérifier en jeu / incertain
 - Alloys (ligue précédente) : encore obtenables ou non.
 - Recettes de niveau 2-3 : logique de craft déduite des mécaniques, non testée en 1.0.
+
+## Outils de craft (GitHub)
+
+Relevé le 24/12/2026. Lus, pas testés en jeu ; code non audité. Vérifie les [règles GGG](#outils) avant d’installer.
+
+| Projet | À quoi il sert | Licence | Attention |
+|---|---|---|---|
+| [POE2_HTC](https://github.com/Dboire9/POE2_HTC) ([poe2htc.com](https://poe2htc.com)) | Dans le navigateur, rien à installer : route de craft, chances par étape, coût moyen aux prix poe.ninja | AGPL-3.0 | Les poids des mods sont communautaires, et une partie est déduite pour la 1.0 (arcs compris). Traite les % comme des estimations. |
+| [LazyPoe2](https://github.com/andyanthoine/lazypoe2) | Overlay Windows en français : paliers, mods encore possibles, effet de chaque orbe, prix | GPL-3.0 | Lit le presse-papiers et l’écran, interroge une API de trade non documentée. Laisse désactivé « Travel to hideout ». |
+| [repoe-fork/poe2](https://github.com/repoe-fork/poe2) | Données du jeu en JSON ; source de l’onglet [Mods](#mods) | MIT | Pas de poids de tirage. |
+
+Beaucoup d’autres projets de craft existent sur GitHub ; la plupart sont récents et peu suivis.
 
 ### Sources
 - https://www.poe2way.com/patch-notes/1.0.0/en
